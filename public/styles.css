@@ -1,0 +1,6534 @@
+:root{--bg:#d5d5d5;--panel:#fff;--soft:#d0d0d0;--text:#111;--muted:#626262;--line:#a8a8a8}*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--text);font-size:16px}.topbar{height:54px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 28px;gap:20px;border-bottom:1px solid #eee}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#111;font-size:17px;white-space:nowrap}.headset{font-size:28px;font-weight:bold;line-height:1}.topbar nav{display:flex;align-items:center;gap:24px;height:100%}.topbar nav a{color:#111;text-decoration:none;padding:8px 5px;white-space:nowrap}.topbar nav a.active,.topbar nav .it-nav{background:#d1d1d1}
+.shell {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 22px 24px 20px;
+    min-height: calc(100vh - 126px);
+}
+
+.page{display:none}.page.active{display:block}.hero,.process,.dashboard-panel,.welcome-login,.login-card,.tracking-head,.white-panel,.success-card,.form-layout{background:#fff}.hero{padding:20px 16px 16px}.hero h1{font-size:29px;line-height:1.05;margin:0 0 6px;font-weight:750}.hero p{margin:0 0 22px;line-height:1.25}.hero-actions{display:flex;gap:9px}.btn{border:0;background:#d5d5d5;color:#111;text-decoration:none;display:inline-flex;justify-content:center;align-items:center;padding:9px 14px;font:inherit;cursor:pointer}.btn:hover{background:#c3c3c3}.btn.primary{background:#d1d1d1;font-weight:600}.three-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:22px 0}.three-cards article{background:#fff;padding:16px 14px;min-height:110px}.three-cards p{margin:7px 0 0;line-height:1.35}.process{padding:18px 20px}.process h3{margin:0 0 14px}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.process-grid article{background:#d4d4d4;padding:10px 12px}.process-grid p{margin:3px 0 0;line-height:1.25}.form-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:38px;padding:28px 22px;min-height:650px}.form-col h2{font-size:26px;margin:0 0 22px}.form-col label,.login-card label{display:flex;flex-direction:column;gap:8px;font-weight:600;margin-bottom:18px}.two-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.form-col input,.form-col select,.form-col textarea,.login-card input{width:100%;border:0;border-radius:0;background:#d2d2d2;padding:11px 12px;font:inherit;color:#111;min-width:0}.form-col textarea{resize:vertical}.form-col input[type=file]{font-size:14px}.muted,.hint{font-weight:normal;color:#555;font-size:13px}.hint{margin-top:-12px}.submit-btn{min-width:180px;margin-top:2px}.message{color:#222;font-weight:600}.message.error{color:#a50000}.message:empty{display:none}.success-card{text-align:center;padding:30px 15px}.checkmark{font-size:50px;border:2px solid #111;border-radius:50%;width:72px;height:72px;margin:0 auto 10px;line-height:68px}.success-card h1{margin:0 0 10px;font-size:29px}.success-card p{margin:0}.ticket-number{text-align:center;padding:18px 0}.ticket-number span,.ticket-number p{display:block;font-size:18px}.ticket-number strong{display:block;font-size:31px;margin:8px}.ticket-number p{max-width:500px;margin:8px auto}.white-panel{padding:18px;margin:16px 0}.white-panel h2{margin:0 0 15px;font-size:23px}.info-row{display:grid;grid-template-columns:28% 1fr;padding:13px 0;border-bottom:1px dashed #888}.info-row:last-child{border-bottom:0}.tracking-head{text-align:center;padding:28px 18px 30px}.tracking-head h1{font-size:34px;margin:0 0 10px}.tracking-head>p{font-size:20px;margin:0 0 30px}.searchbox{display:flex;border:1px solid #aaa;border-radius:8px;overflow:hidden;background:#fff;max-width:900px;margin:auto}.searchbox input{flex:1;border:0;padding:13px 18px;font:inherit;font-size:20px;min-width:0;outline:none}.searchbox button{border:0;background:#fff;font-size:32px;padding:0 20px;cursor:pointer}.tracking-summary{background:#fff;padding:18px 20px;margin-top:18px}.tracking-summary h2{font-size:30px;margin:4px 0 14px}.tracking-summary .ticket-title{font-size:25px;font-weight:bold;margin:8px 0 18px}.tracking-summary .info-row{font-size:18px}.timeline{margin:12px 0 20px;padding-left:20px;border-left:3px solid #bdbdbd}.timeline>div{position:relative;padding:0 0 22px 18px}.timeline>div:before{content:"";position:absolute;left:-31px;top:0;width:19px;height:19px;border-radius:50%;background:#111;border:3px solid white;box-shadow:0 0 0 1px #111}.timeline p{margin:3px 0 0}.welcome-login{text-align:center;padding:30px 15px;margin-bottom:22px}.welcome-login h1{font-size:30px;margin:0 0 14px}.welcome-login p{font-size:20px;margin:0}.login-card{max-width:800px;margin:0 auto;padding:44px 22px;text-align:center}.login-card h2{font-size:26px;margin:0 0 4px}.login-card>p{margin:0 0 34px}.login-card label{text-align:left;font-weight:400;margin-bottom:12px}.login-card small{display:block;text-align:left;margin:-4px 0 18px}.login-card .btn{min-width:290px;margin:14px auto 10px;display:flex}.login-card .center{text-align:center;margin:0}.dashboard-search {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 25px;
+  clear: both;
+}.dashboard-search input{flex:1;border:0;background:#fff;padding:12px 16px;font:inherit;font-size:18px;min-width:0}.dashboard-panel{padding:18px}.tabs {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  clear: both;
+  margin-top: 0;
+  margin-bottom: 16px;
+}.tabs button{border:0;background:#fff;padding:9px 15px;font:inherit;cursor:pointer}.tabs button.active{background:#ccc;font-weight:bold}.dashboard-columns{display:grid;grid-template-columns:minmax(260px, .9fr) minmax(0,1.5fr);gap:18px}.ticket-card{background:#d0d0d0;padding:14px;margin-bottom:10px;cursor:pointer;border:2px solid transparent}.ticket-card.selected{border-color:#222}.ticket-card h3{margin:0 0 8px;font-size:19px}.ticket-card p{margin:6px 0;line-height:1.25}.status-pill{display:inline-block;background:#fff;padding:6px 10px;min-width:110px;text-align:center;font-weight:bold}.ticket-detail{background:#fff;padding:18px;min-height:360px}.ticket-detail h2{margin:0 0 12px}.ticket-detail .description{background:#d2d2d2;padding:16px;white-space:pre-wrap;line-height:1.35}.activity{background:#d2d2d2;padding:13px;margin:10px 0}.activity-head{display:flex;justify-content:space-between;gap:10px;font-weight:bold}.reply-row{display:flex;gap:12px;margin:14px 0}.reply-row textarea{flex:1;min-width:0;background:#d2d2d2;border:0;padding:14px;font:inherit;min-height:90px}.reply-row button{min-width:80px;border:0;background:#d2d2d2;font:inherit;cursor:pointer}.status-box{background:#d2d2d2;padding:14px;margin-top:12px;max-width:350px}.status-box label{display:block;font-weight:bold;margin-bottom:12px}.status-box select{display:block;width:100%;background:#fff;border:0;padding:10px;font:inherit;margin:10px 0}.empty-state{padding:30px 15px;color:#555;text-align:center}.toast{position:fixed;bottom:18px;right:18px;background:#111;color:#fff;padding:12px 18px;display:none;max-width:90vw;z-index:5}footer{background:#fff;text-align:center;padding:16px;line-height:1.5;color:#333}
+@media(max-width:850px){.topbar{height:auto;min-height:54px;align-items:flex-start;padding:12px 14px;flex-direction:column;gap:8px}.topbar nav{gap:8px;flex-wrap:wrap}.topbar nav a{font-size:14px;padding:7px}.shell{padding:12px}.form-layout{grid-template-columns:1fr;gap:20px;padding:20px 14px}.dashboard-columns{grid-template-columns:1fr}.process-grid{grid-template-columns:repeat(2,1fr)}.three-cards{gap:10px}.three-cards article{padding:12px}.hero h1{font-size:25px}.desktop{display:none}}@media(max-width:540px){.three-cards{grid-template-columns:1fr}.two-fields{grid-template-columns:1fr}.process-grid{grid-template-columns:1fr}.tracking-head h1{font-size:27px}.tracking-head>p{font-size:16px}.ticket-number strong{font-size:26px}.info-row{grid-template-columns:1fr;gap:5px}.login-card{padding:30px 16px}.login-card .btn{min-width:0;width:100%}.activity-head{flex-direction:column}.hero p{margin-bottom:16px}.dashboard-panel{padding:10px}}
+
+/* Memastikan area halaman memenuhi tinggi layar */
+.shell {
+    min-height: calc(100vh - 126px);
+    display: flex;
+    flex-direction: column;
+}
+
+.page.active {
+    flex: 1;
+}
+
+/* Khusus halaman beranda */
+#page-beranda.page.active {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* Footer tetap di bawah */
+footer {
+    margin-top: auto;
+}
+/* ==========================================
+   STYLE DASHBOARD TABEL IT HELPDESK
+   ========================================== */
+
+/* Container Tabel agar responsive di layar kecil */
+#table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  margin-top: 15px;
+  border: 1px solid #e5e7eb;
+}
+/* Style Utama Tabel */
+#table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+#table-container th {
+  background-color: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-bottom: 2px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+#table-container td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  vertical-align: middle;
+}
+
+/* Efek Highlight saat kursor diarahkan ke baris tabel */
+#table-container tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+#table-container tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Styling Badge Status di Tabel */
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 4px;
+  background-color: #e2e8f0;
+  color: #334155;
+  text-transform: capitalize;
+}
+
+/* Styling Tombol Aksi Kecil */
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Container Tampilan Analisis/Detail */
+#detail-view-container {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Perbaikan overflow khusus Dashboard IT */
+#ticket-list,
+#ticket-detail {
+  min-width: 0;
+  max-width: 100%;
+}
+
+#ticket-list .ticket-card,
+#ticket-list .ticket-card p,
+#ticket-list .ticket-card h3 {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+#ticket-detail h2,
+#ticket-detail p,
+#ticket-detail .description,
+#ticket-detail .activity,
+#ticket-detail .activity-head {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+#ticket-detail .description {
+  white-space: pre-wrap;
+}
+/* Posisi tombol Back di sebelah kiri */
+.back-button {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+/* =====================================
+   CHAT WIDGET DTS HELPDESK
+   ===================================== */
+
+#chat-widget {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 9999;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#chat-toggle {
+  width: 58px;
+  height: 58px;
+  border: none;
+  border-radius: 50%;
+  background: #222;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(0,0,0,.2);
+}
+
+
+#chat-window {
+  position: absolute;
+  right: 0;
+  bottom: 72px;
+  width: 420px;
+  max-width: calc(100vw - 32px);
+  height: 600px;
+  max-height: calc(100vh - 110px);
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(0,0,0,.22);
+}
+
+
+#chat-window[hidden] {
+  display: none;
+}
+
+.chat-header {
+  background: #222;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-header strong,
+.chat-header small {
+  display: block;
+}
+
+.chat-header small {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #ddd;
+}
+
+#chat-close {
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+#chat-messages {
+  flex: 1;
+  padding: 14px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #f5f5f5;
+}
+
+.chat-welcome {
+  background: white;
+  padding: 11px;
+  max-width: 85%;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+#chat-form {
+  display: flex;
+  gap: 7px;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  background: white;
+}
+
+#chat-input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #ccc;
+  padding: 10px;
+  font: inherit;
+  outline: none;
+}
+
+#chat-form button {
+  border: none;
+  background: #222;
+  color: white;
+  padding: 0 13px;
+  cursor: pointer;
+}
+
+@media(max-width: 540px) {
+  #chat-widget {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  #chat-window {
+    width: calc(100vw - 28px);
+  }
+}
+
+/* =====================================
+   CHAT QUICK REPLIES - DTS HELPDESK
+   ===================================== */
+
+#chat-quick-replies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 14px 14px;
+  background: #f5f5f5;
+  border-top: 1px solid #e5e5e5;
+}
+
+.chat-quick-btn {
+  flex: 1 1 calc(50% - 8px);
+  min-height: 38px;
+  padding: 9px 10px;
+  border: 1px solid #d5d5d5;
+  border-radius: 20px;
+  background: #fff;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+.chat-quick-btn:hover {
+  background: #222;
+  color: #fff;
+  border-color: #222;
+  transform: translateY(-1px);
+}
+
+.chat-quick-btn:active {
+  transform: scale(.97);
+}
+
+.chat-welcome {
+  border-radius: 12px 12px 12px 3px;
+  line-height: 1.6;
+  padding: 13px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.05);
+}
+.it-reply-dropzone {
+  border: 2px dashed #9ca3af;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  cursor: pointer;
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  color: #374151;
+}
+
+.it-reply-dropzone:hover,
+.it-reply-dropzone.drag-over {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.it-reply-dropzone small,
+.it-reply-dropzone span {
+  color: #6b7280;
+  font-size: 12px;
+}
+/* =====================================
+   STATISTIK TIKET DASHBOARD IT
+   ===================================== */
+
+/* =====================================
+   STATISTIK TIKET DASHBOARD IT
+   ===================================== */
+
+.ticket-stats {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.ticket-stat {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 8px 4px !important;
+  background: #fff;
+  border: 1px solid #cfcfcf;
+  border-radius: 6px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.ticket-stat span {
+  display: block;
+  font-size: 11px;
+  color: #626262;
+  margin-bottom: 5px;
+}
+
+.ticket-stat strong {
+  display: block;
+  font-size: 18px;
+  color: #111;
+}
+
+@media (max-width: 400px) {
+  .ticket-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .ticket-stat {
+    padding: 12px;
+  }
+}
+
+/* Memisahkan Search dari Tab Dashboard */
+.dashboard-panel {
+  display: block;
+}
+
+.dashboard-search {
+  display: flex;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.dashboard-search input {
+  flex: 1;
+  min-width: 0;
+}
+
+.tabs {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+/* Pisahkan baris Search dan Tab */
+#page-dashboard .dashboard-panel {
+  display: block !important;
+}
+
+#page-dashboard .dashboard-search {
+  display: flex !important;
+  width: 100%;
+  margin-bottom: 30px !important;
+}
+
+#page-dashboard .tabs {
+  display: flex !important;
+  width: 100%;
+  margin-top: 0 !important;
+  clear: both;
+}
+#it-search {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  width: 100% !important;
+  min-height: 42px;
+  background: #fff !important;
+  border: 1px solid #999 !important;
+  padding: 12px 16px !important;
+  flex: 1 1 auto !important;
+}
+
+.dashboard-search {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  width: 100% !important;
+  gap: 10px !important;
+  margin-bottom: 25px !important;
+}
+.ticket-stat {
+  padding: 8px 12px;
+  min-height: 55px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+}
+
+.ticket-stat span {
+  font-size: 13px;
+}
+
+.ticket-stat strong {
+  font-size: 20px;
+}
+.ticket-stats {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 14px;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.ticket-stat {
+  min-width: 0;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Tabel khusus daftar tiket Open */
+#table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 15px;
+  background: #fff;
+}
+
+#table-container table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+#table-container th {
+  background: #d0d0d0;
+  color: #111;
+  padding: 12px;
+  border: 1px solid #aaa;
+  white-space: nowrap;
+}
+
+#table-container td {
+  padding: 12px;
+  border: 1px solid #ccc;
+  color: #111;
+  vertical-align: middle;
+}
+
+#table-container tbody tr:hover {
+  background: #eee;
+}
+
+.ticket-table-row {
+  cursor: pointer;
+}
+
+.ticket-table-row.selected {
+  background: #e5e5e5;
+}
+
+.ticket-table-row td:last-child {
+  white-space: nowrap;
+}
+.dashboard-columns.open-table-full {
+  display: block;
+}
+
+.dashboard-columns.open-table-full #ticket-list {
+  width: 100%;
+  max-width: 100%;
+}
+
+.dashboard-columns.open-table-full #ticket-detail {
+  display: none;
+}
+.dashboard-columns.open-detail-view {
+  display: block;
+}
+
+.dashboard-columns.open-detail-view #ticket-list {
+  display: none;
+}
+
+/* =====================================
+   DETAIL TIKET - DESAIN LEBIH RAPI
+   ===================================== */
+
+#ticket-detail {
+  background: #fff;
+  padding: 28px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+  line-height: 1.6;
+}
+
+/* Tombol kembali */
+#ticket-detail #back-to-ticket-list {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 22px;
+  padding: 9px 15px;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#ticket-detail #back-to-ticket-list:hover {
+  background: #e5e7eb;
+}
+
+/* Nomor tiket */
+#ticket-detail h2 {
+  font-size: 25px;
+  color: #111827;
+  margin: 0 0 14px;
+}
+
+/* Judul dan status */
+#ticket-detail .activity-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+#ticket-detail .activity-head b {
+  font-size: 17px;
+  color: #1f2937;
+}
+
+/* Informasi customer */
+#ticket-detail > p {
+  color: #4b5563;
+  margin: 10px 0;
+  line-height: 1.8;
+}
+
+/* Judul setiap bagian */
+#ticket-detail h3 {
+  color: #1f2937;
+  font-size: 16px;
+  margin: 24px 0 10px;
+}
+
+/* Deskripsi tiket */
+#ticket-detail .description {
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 18px;
+  color: #374151;
+  line-height: 1.8;
+}
+
+/* Link lampiran */
+#ticket-detail a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#ticket-detail a:hover {
+  text-decoration: underline;
+}
+
+/* Status workflow */
+#ticket-detail .status-box {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+#ticket-detail .status-box label {
+  display: block;
+  color: #374151;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+#ticket-detail #status-select {
+  width: 100%;
+  padding: 11px 12px;
+  margin: 10px 0 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+}
+
+#ticket-detail #save-status {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Aktivitas */
+#ticket-detail .activity {
+  padding: 16px;
+  margin: 12px 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+  #ticket-detail {
+    padding: 16px;
+  }
+
+  #ticket-detail h2 {
+    font-size: 21px;
+  }
+
+  #ticket-detail .activity-head {
+    align-items: flex-start;
+  }
+}
+
+
+.dashboard-columns.open-detail-view #ticket-detail {
+  display: block !important;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Layout Detail Tiket Analysis dan Execution */
+#ticket-detail .analysis-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#ticket-detail .analysis-detail-grid > .analysis-ticket-info,
+#ticket-detail .analysis-detail-grid > .analysis-chat-panel {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 18px;
+  align-self: stretch;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+#ticket-detail .analysis-chat-panel {
+  overflow-wrap: anywhere;
+}
+
+
+@media (max-width: 850px) {
+  #ticket-detail .analysis-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Menjaga ukuran form balasan Analysis dan Execution */
+#ticket-detail #reply-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  min-width: 0;
+  gap: 12px;
+}
+
+#ticket-detail #reply-form textarea {
+  width: 100%;
+  min-width: 0;
+  flex: none;
+  box-sizing: border-box;
+}
+
+#ticket-detail #reply-form .it-reply-dropzone,
+#ticket-detail #reply-form #it-reply-preview {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+#ticket-detail #reply-form > button {
+  align-self: flex-end;
+}
+
+/* Riwayat aktivitas Analysis dan Execution dibuat lebih ringkas */
+#ticket-detail .analysis-chat-panel > .activity {
+  padding: 8px 10px;
+  margin: 0 0 7px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f9fafb;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+#ticket-detail .analysis-chat-panel > .activity .activity-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 3px;
+}
+
+#ticket-detail .analysis-chat-panel > .activity .activity-head b {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#ticket-detail .analysis-chat-panel > .activity .activity-head span {
+  font-size: 10px;
+  color: #6b7280;
+  white-space: nowrap;
+}
+
+#ticket-detail .analysis-chat-panel > .activity p {
+  font-size: 11px;
+  line-height: 1.4;
+  margin: 3px 0;
+  overflow-wrap: anywhere;
+}
+#ticket-detail .ticket-chat-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#ticket-detail .ticket-chat-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.ticket-chat-row {
+  display: flex;
+  width: 100%;
+  margin: 10px 0;
+}
+
+.ticket-chat-row.customer {
+  justify-content: flex-start;
+}
+
+.ticket-chat-row.it {
+  justify-content: flex-end;
+}
+
+.ticket-chat-bubble {
+  max-width: 75%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: #f1f1f1;
+  overflow-wrap: anywhere;
+}
+
+.ticket-chat-row.it .ticket-chat-bubble {
+  background: #d9fdd3;
+}
+
+.ticket-chat-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+.ticket-chat-bubble p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+.upload-area {
+  min-height: 75px;
+  padding: 12px 16px;
+  border: 1px dashed #bfc7d1;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  text-align: center;
+}
+
+.upload-area p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.upload-area small {
+  font-size: 11px;
+  color: #777;
+}
+.upload-area {
+  min-height: 45px !important;
+  height: auto !important;
+  padding: 6px 10px !important;
+  gap: 2px !important;
+  border-radius: 7px;
+}
+
+.upload-area p {
+  font-size: 11px !important;
+  line-height: 1.3;
+}
+
+.upload-area small {
+  font-size: 9px !important;
+}
+
+#attachment-list {
+  margin-top: 5px;
+  font-size: 11px;
+}
+
+#attachment-list > div {
+  padding: 3px 6px;
+  margin-bottom: 3px;
+}
+
+#attachment-list button {
+  padding: 3px 7px;
+  font-size: 10px;
+}
+.ticket-chat-row.customer {
+  display: flex !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+}
+
+.ticket-chat-row.it {
+  display: flex !important;
+  justify-content: flex-end !important;
+  width: 100% !important;
+}
+
+.ticket-chat-bubble {
+  width: fit-content;
+  max-width: 75%;
+}
+
+/* =========================================
+   COMPACT DETAIL TIKET - DTS HELPDESK
+   ========================================= */
+
+/* Panel utama */
+#ticket-detail {
+  padding: 16px !important;
+  line-height: 1.4 !important;
+  border-radius: 10px;
+}
+
+/* Tombol kembali */
+#ticket-detail #back-to-ticket-list {
+  margin-bottom: 12px;
+  padding: 7px 12px;
+}
+
+/* Judul nomor tiket */
+#ticket-detail h2 {
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+/* Informasi customer */
+#ticket-detail > p {
+  margin: 5px 0;
+  line-height: 1.4;
+  font-size: 14px;
+}
+
+/* Judul setiap bagian */
+#ticket-detail h3 {
+  font-size: 15px;
+  margin: 14px 0 6px;
+}
+
+/* Deskripsi masalah */
+#ticket-detail .description {
+  padding: 11px 13px;
+  line-height: 1.5;
+  font-size: 14px;
+  border-radius: 7px;
+}
+
+/* Aktivitas dan riwayat */
+#ticket-detail .activity {
+  padding: 10px 12px;
+  margin: 7px 0;
+  border-radius: 7px;
+  line-height: 1.4;
+}
+
+/* Status tiket */
+#ticket-detail .status-box {
+  padding: 12px;
+  margin-top: 14px;
+  border-radius: 8px;
+}
+
+/* Label status */
+#ticket-detail .status-box label {
+  margin-bottom: 5px;
+}
+
+/* Dropdown status */
+#ticket-detail #status-select {
+  padding: 8px 10px;
+  margin: 6px 0 10px;
+}
+
+/* Tombol simpan */
+#ticket-detail #save-status {
+  padding: 9px;
+}
+
+/* Form balasan */
+#ticket-detail .reply-row {
+  gap: 8px;
+  margin: 9px 0;
+}
+
+#ticket-detail .reply-row textarea {
+  min-height: 65px;
+  padding: 10px;
+}
+
+/* Tampilan mobile */
+@media (max-width: 600px) {
+  #ticket-detail {
+    padding: 12px !important;
+  }
+
+  #ticket-detail h2 {
+    font-size: 19px;
+  }
+}
+/* Memperbaiki jarak/space yang terlalu jauh pada kotak Description */
+.description {
+  white-space: pre-line;       /* Mencegah baris kosong berlebih tertumpuk */
+  margin-top: 4px;             /* Merapatkan jarak dari judul "Description" ke isi */
+  margin-bottom: 8px;          /* Merapatkan jarak ke bawah */
+  padding: 10px 12px;          /* Menyesuaikan padding dalam kotak */
+  line-height: 1.4;            /* Mengatur jarak antar baris teks agar tidak terlalu renggang */
+}
+
+/* Merapatkan jarak antar paragraf/elemen di dalam deskripsi & lampiran */
+.description p {
+  margin: 4px 0 !important;
+}
+
+.description {
+  min-height: unset !important; /* Menghilangkan tinggi minimal yang bikin melar */
+  height: auto !important;      /* Tinggi menyesuaikan isi secara otomatis */
+  max-height: none;
+  padding: 12px 16px;           /* Padding dalam kotak agar tetap rapi */
+  margin-bottom: 16px;          /* Jarak bawah ke kotak status */
+  box-sizing: border-box;
+}
+/* Memaksa kotak Description agar tingginya pas sesuai isi, tidak ikut melar */
+.description {
+  min-height: unset !important;
+  height: auto !important;
+  max-height: none !important;
+  flex: 0 0 auto !important;     /* Mencegah elemen ikut meregang dalam flexbox */
+  box-sizing: border-box;
+}
+
+/* Merapatkan jarak antar elemen di dalam area tersebut */
+.description p {
+  margin-bottom: 6px !important;
+}
+/* Memaksa area detail tiket & deskripsi agar pas seukuran isi */
+#ticket-detail {
+  height: auto !important;
+  min-height: auto !important;
+}
+
+.description {
+  height: auto !important;
+  min-height: unset !important;
+  max-height: none !important;
+  flex: none !important;
+  display: block !important;
+  padding: 12px 16px !important;
+  margin-bottom: 16px !important;
+}
+/* =====================================================
+   MEMPERBAIKI KOTAK DESKRIPSI AGAR PAS SESUAI ISI
+   ===================================================== */
+
+/* 1. Paksa panel kiri (informasi tiket) agar tidak ikut melar memenuhi tinggi layar */
+.analysis-detail-grid {
+  align-items: start !important; /* Membuat tinggi kolom kiri menyesuaikan isinya sendiri */
+}
+
+.analysis-ticket-info {
+  height: auto !important;
+  min-height: unset !important;
+}
+
+/* 2. Atur kotak description agar tingginya pas, tidak ada space kosong */
+.description {
+  height: auto !important;
+  min-height: unset !important;
+  max-height: none !important;
+  flex: none !important;
+  display: block !important;
+  padding: 12px 16px !important;
+  margin-bottom: 16px !important;
+  box-sizing: border-box;
+}
+
+/* 3. Rapikan jarak antar elemen di dalam description agar tidak renggang */
+.description p {
+  margin: 4px 0 !important;
+}
+
+.description div {
+  margin-top: 4px !important;
+}
+.description {
+  height: auto !important;
+  min-height: unset !important;
+  max-height: none !important;
+  flex: none !important;
+  display: block !important;
+  padding: 12px 16px !important;
+  margin-bottom: 16px !important;
+}
+/* Mematikan sifat peregangan pada panel informasi tiket sebelah kiri */
+.analysis-ticket-info {
+  height: auto !important;
+  min-height: unset !important;
+  flex: none !important;
+}
+
+/* Memastikan kontainer grid pembungkusnya rata atas (tidak stretch) */
+.analysis-detail-grid {
+  align-items: start !important;
+}
+/* Sembunyikan detail saat daftar tiket ditampilkan */
+.dashboard-columns.open-table-full #ticket-detail {
+  display: none !important;
+}
+
+/* Tampilkan detail hanya saat tiket dipilih */
+.dashboard-columns.open-detail-view #ticket-detail {
+  display: block !important;
+}
+/* Merapikan tabel tiket Open */
+#table-container table {
+  font-size: 12px !important;
+}
+
+#table-container th,
+#table-container td {
+  padding: 7px 9px !important;
+  line-height: 1.3 !important;
+}
+
+/* Mengecilkan dan merapatkan teks deskripsi di tabel */
+#table-container td p {
+  font-size: 12px !important;
+  line-height: 1.3 !important;
+  margin: 2px 0 !important;
+}
+
+/* Merapatkan tampilan lampiran di tabel */
+#table-container td a {
+  display: inline-block;
+  font-size: 11px !important;
+  line-height: 1.3 !important;
+  margin: 1px 0 !important;
+}
+
+/* Menghilangkan jarak kosong berlebihan */
+#table-container td div {
+  margin-top: 2px !important;
+  margin-bottom: 2px !important;
+}
+
+/* =========================================
+   PERBAIKAN JARAK FORM OPEN TICKET
+   ========================================= */
+
+#page-keluhan .form-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+#page-keluhan .form-col label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 10px !important;
+}
+
+/* Kotak deskripsi dan bantuan */
+#page-keluhan .form-col textarea {
+  margin: 0;
+}
+
+/* Bagian lampiran */
+#page-keluhan .form-col label:has(#attachment-input) {
+  margin-top: 0 !important;
+  margin-bottom: 5px !important;
+}
+
+/* Daftar file terlampir */
+#page-keluhan #attachment-list {
+  margin-top: 3px !important;
+  margin-bottom: 3px !important;
+}
+
+/* Keterangan ukuran dan format file */
+#page-keluhan .hint {
+  margin-top: 3px !important;
+  margin-bottom: 8px !important;
+  line-height: 1.4;
+}
+
+/* Tombol kirim */
+#page-keluhan .submit-btn {
+  margin-top: 0 !important;
+}
+/* Perbaikan jarak antara textarea dan lampiran Open Ticket */
+#page-keluhan .form-col label {
+  margin-bottom: 10px !important;
+}
+
+#page-keluhan .form-col label:has(textarea) {
+  margin-bottom: 10px !important;
+}
+
+#page-keluhan .form-col .attachment-label {
+  margin-top: 0 !important;
+  margin-bottom: 5px !important;
+  gap: 5px !important;
+}
+
+#page-keluhan #attachment-list {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+#page-keluhan .hint {
+  margin-top: 3px !important;
+}
+#page-keluhan textarea[name="description"] {
+  height: 65px !important;
+  min-height: 65px !important;
+  max-height: 65px !important;
+  padding: 8px 10px !important;
+  resize: none !important;
+  box-sizing: border-box !important;
+}
+
+#page-keluhan textarea[name="help_needed"] {
+  height: 65px !important;
+  min-height: 65px !important;
+  max-height: 65px !important;
+  padding: 8px 10px !important;
+  resize: none !important;
+  box-sizing: border-box !important;
+}
+
+/* =========================================
+   FIX DETAIL TIKET OPEN - DESCRIPTION
+   ========================================= */
+
+/* Panel informasi tiket Open */
+#ticket-detail .analysis-ticket-info {
+    height: fit-content !important;
+    min-height: 0 !important;
+    align-self: start !important;
+}
+
+/* Grid informasi tiket */
+#ticket-detail .analysis-detail-grid {
+    align-items: start !important;
+}
+
+/* Kotak Description */
+#ticket-detail .analysis-ticket-info .description {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    flex: none !important;
+
+    padding: 8px 12px !important;
+    margin-top: 4px !important;
+    margin-bottom: 8px !important;
+
+    line-height: 1.4 !important;
+    font-size: 13px !important;
+    white-space: pre-wrap !important;
+
+    box-sizing: border-box !important;
+}
+
+/* Merapatkan isi Description */
+#ticket-detail .analysis-ticket-info .description p {
+    margin: 2px 0 !important;
+    line-height: 1.4 !important;
+}
+
+/* Merapatkan bagian lampiran */
+#ticket-detail .analysis-ticket-info #attachment-list {
+    margin-top: 3px !important;
+    margin-bottom: 5px !important;
+    padding: 0 !important;
+}
+
+/* Jarak antar file lampiran */
+#ticket-detail .analysis-ticket-info #attachment-list > div {
+    padding: 4px 8px !important;
+    margin: 0 0 3px !important;
+    line-height: 1.3 !important;
+}
+
+/* Link lampiran */
+#ticket-detail .analysis-ticket-info #attachment-list a {
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+}
+
+/* Judul Description dan Attachments */
+#ticket-detail .analysis-ticket-info h3 {
+    margin-top: 12px !important;
+    margin-bottom: 5px !important;
+}
+/* Rapikan tampilan Description pada Detail Ticket */
+#ticket-detail .description {
+    max-width: 900px !important;
+    white-space: pre-line !important;
+    line-height: 1.4 !important;
+}
+
+/* Rapikan jarak lampiran */
+#ticket-detail .description > p {
+    white-space: normal !important;
+    margin: 0 0 3px 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    line-height: 1.3 !important;
+}
+
+/* Link lampiran */
+#ticket-detail .description > p a {
+    display: inline-block;
+    margin: 0 !important;
+}
+
+#ticket-detail .description .ticket-attachment-item a {
+  font-weight: bold !important;
+}
+#ticket-detail .description .ticket-attachment-item {
+  white-space: normal !important;
+  margin: 2px 0 !important;
+  line-height: 1.4 !important;
+}
+
+#ticket-detail .description .ticket-attachment-item a {
+  font-weight: bold !important;
+}
+/* Perbaikan tampilan lampiran pada Detail Ticket Open */
+#ticket-detail .description .ticket-attachment-item {
+    display: block !important;
+    white-space: normal !important;
+    margin: 3px 0 !important;
+    padding: 0 !important;
+    line-height: 1.5 !important;
+    font-size: 14px !important;
+}
+
+#ticket-detail .description .ticket-attachment-item a {
+    font-weight: 700 !important;
+    display: inline-block !important;
+    white-space: normal !important;
+    color: #2563eb !important;
+    text-decoration: underline !important;
+}
+.ticket-attachment-item {
+  margin-top: 0 !important;
+  margin-bottom: 2px !important;
+  padding: 0 !important;
+}
+
+.description {
+  line-height: 1.4;
+}
+
+.description .ticket-attachment-item:first-child {
+  margin-top: 0 !important;
+}
+.ticket-attachment-item {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.2 !important;
+  height: auto !important;
+}
+
+.ticket-attachment-item a {
+  display: inline-block;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.2 !important;
+}
+.ticket-attachment-item,
+.ticket-attachment-item p {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+/* FIX JARAK ANTAR FILE LAMPIRAN DETAIL TICKET */
+#ticket-detail .description .ticket-attachment-item {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+  height: auto !important;
+}
+
+#ticket-detail .description .ticket-attachment-item a {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+}
+
+/* =========================================
+   FINAL FIX - JARAK DESCRIPTION DETAIL TIKET
+   Khusus panel informasi Analysis & Execution
+   ========================================= */
+
+#ticket-detail .analysis-ticket-info .description {
+    padding: 8px 12px !important;
+    margin: 4px 0 8px !important;
+    line-height: 1.4 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    display: block !important;
+    box-sizing: border-box !important;
+}
+
+/* Merapatkan jarak antarparagraf */
+#ticket-detail .analysis-ticket-info .description p {
+    margin: 3px 0 !important;
+    padding: 0 !important;
+    line-height: 1.4 !important;
+}
+
+/* Jarak judul Description dan Attachments */
+#ticket-detail .analysis-ticket-info h3 {
+    margin-top: 10px !important;
+    margin-bottom: 4px !important;
+}
+
+/* Merapatkan jarak daftar lampiran */
+#ticket-detail .analysis-ticket-info #attachment-list {
+    margin-top: 2px !important;
+    margin-bottom: 4px !important;
+}
+
+#ticket-detail .analysis-ticket-info .ticket-attachment-item {
+    margin: 0 0 2px !important;
+    padding: 0 !important;
+    line-height: 1.3 !important;
+}
+/* FIX JARAK TEKS DESKRIPSI ANALYSIS & EXECUTION */
+#ticket-detail .analysis-ticket-info .description {
+    white-space: normal !important;
+    line-height: 1.4 !important;
+}
+
+#ticket-detail .analysis-ticket-info .description p {
+    white-space: normal !important;
+    margin: 0 0 6px 0 !important;
+    padding: 0 !important;
+    line-height: 1.4 !important;
+}
+/* Layout Analysis & Execution */
+#ticket-detail .analysis-detail-grid {
+    align-items: start !important;
+}
+
+#ticket-detail .analysis-detail-grid > .analysis-ticket-info,
+#ticket-detail .analysis-detail-grid > .analysis-chat-panel {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: start !important;
+}
+
+/* Status tiket di bawah informasi sebelah kiri */
+#ticket-detail .analysis-ticket-info .status-box {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin-top: 12px !important;
+    box-sizing: border-box !important;
+}
+
+/* Chat mengikuti panjang isi percakapan */
+#ticket-detail .analysis-chat-panel {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: start !important;
+}
+/* =================================
+   VERIFIKASI CHAT CUSTOMER
+================================= */
+
+#ticket-chat-verification.ticket-chat-verification {
+    max-width: 480px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#ticket-chat-verification .verification-icon {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eff6ff;
+    border-radius: 16px;
+    font-size: 28px;
+}
+
+#ticket-chat-verification h2 {
+    margin: 0 0 10px;
+    color: #172554;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+#ticket-chat-verification > p {
+    margin: 0 0 26px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#ticket-chat-verify-form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    text-align: left;
+}
+
+#ticket-chat-verify-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#ticket-chat-verify-form input {
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #1e293b;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#ticket-chat-verify-form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+#ticket-chat-verify-form button {
+    width: 100%;
+    min-height: 47px;
+    margin-top: 5px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#ticket-chat-verify-message {
+    margin: 0;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    #ticket-chat-verification.ticket-chat-verification {
+        margin: 24px auto;
+        padding: 24px 18px;
+    }
+
+    #ticket-chat-verification h2 {
+        font-size: 20px;
+    }
+}
+
+/* =========================================
+   TRACKING TIKET - FINAL LAYOUT CHAT
+   ========================================= */
+
+#page-tracking.active {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    column-gap: 20px;
+    row-gap: 15px;
+    align-items: stretch !important;
+}
+
+#page-tracking .tracking-head {
+    grid-column: 1 / -1;
+    grid-row: 1;
+}
+
+#page-tracking #tracking-message {
+    grid-column: 1 / -1;
+    grid-row: 2;
+}
+
+#page-tracking #tracking-result {
+    grid-column: 1;
+    grid-row: 3;
+    min-width: 0;
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: start !important;
+}
+
+#page-tracking #customer-ticket-chat:not([hidden]) {
+    grid-column: 2;
+    grid-row: 3;
+    display: flex !important;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 18px;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+/* Kotak percakapan */
+#page-tracking #ticket-chat-conversation:not([hidden]) {
+    display: flex !important;
+    flex-direction: column;
+    flex: 1 1 auto;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+}
+
+/* Area isi chat: memenuhi ruang kosong ke bawah */
+#page-tracking #ticket-chat-messages {
+    flex: 1 1 0 !important;
+    min-height: 0 !important;
+    width: 100%;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+/* Header dan form tetap pada ukurannya */
+#page-tracking .ticket-chat-header,
+#page-tracking #ticket-chat-form,
+#page-tracking #ticket-chat-message {
+    flex-shrink: 0;
+}
+
+/* Verifikasi */
+#page-tracking #ticket-chat-verification:not([hidden]) {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+/* Elemen tersembunyi */
+#page-tracking #customer-ticket-chat[hidden],
+#page-tracking #ticket-chat-verification[hidden],
+#page-tracking #ticket-chat-conversation[hidden] {
+    display: none !important;
+}
+
+/* Tampilan HP */
+@media (max-width: 700px) {
+    #page-tracking.active {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+    }
+
+    #page-tracking #tracking-result,
+    #page-tracking #customer-ticket-chat:not([hidden]) {
+        grid-column: 1;
+        grid-row: auto;
+        height: auto;
+        min-height: 400px;
+    }
+
+    #page-tracking #ticket-chat-conversation:not([hidden]) {
+        min-height: 400px;
+    }
+
+    #page-tracking #ticket-chat-messages {
+        min-height: 250px !important;
+    }
+}
+/* Hilangkan kotak putih pembungkus luar */
+#page-tracking #customer-ticket-chat {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+/* Pertahankan satu kotak putih pada form login */
+#page-tracking #ticket-chat-verification {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: none;
+    padding: 20px;
+}
+#page-tracking #customer-ticket-chat:not([hidden]) {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+#page-tracking #ticket-chat-verification {
+    width: 85%;
+    max-width: 500px;
+    margin: auto !important;
+}
+/* Rapikan jarak label dan jawaban informasi tiket */
+#page-tracking .info-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#page-tracking .info-row > b:first-child {
+    flex: 0 0 130px;
+}
+
+#page-tracking .info-row > span {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Batasi teks panjang agar tidak keluar dari kolom */
+#page-tracking .description {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    white-space: pre-wrap;
+}
+
+#page-tracking .description p,
+#page-tracking .description div {
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    white-space: pre-wrap;
+}
+
+/* Pastikan panel informasi tidak melebar */
+#page-tracking .white-panel {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+/* =========================================
+   FIX JARAK DESKRIPSI TRACKING TIKET
+   ========================================= */
+#page-tracking #tracking-result .description {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 8px 0 !important;
+    padding: 0 !important;
+    line-height: 1.3 !important;
+    white-space: normal !important;
+    box-sizing: border-box !important;
+}
+
+#page-tracking #tracking-result .description-item {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 0 8px 0 !important;
+    padding: 0 !important;
+}
+
+#page-tracking #tracking-result .description-item b {
+    display: block !important;
+    margin: 0 0 2px 0 !important;
+    padding: 0 !important;
+    line-height: 1.2 !important;
+}
+
+#page-tracking #tracking-result .description-text {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.3 !important;
+    white-space: pre-wrap !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+}
+/* FIX FINAL: PANEL INFORMASI TRACKING TIDAK BOLEH MELAR */
+
+#page-tracking #tracking-result > .white-panel {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: start !important;
+    box-sizing: border-box !important;
+}
+
+#page-tracking #tracking-result .description {
+    height: auto !important;
+    min-height: 0 !important;
+    flex: none !important;
+    padding: 0 !important;
+    margin: 8px 0 !important;
+}
+
+#page-tracking #tracking-result .description-item {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 0 8px !important;
+    padding: 0 !important;
+}
+
+#page-tracking #tracking-result .description-item b {
+    display: block !important;
+    margin: 0 0 3px !important;
+    line-height: 1.2 !important;
+}
+
+#page-tracking #tracking-result .description-text {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.3 !important;
+    white-space: pre-wrap !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+}
+
+/* Memperpanjang kolom chat Customer ke IT */
+#ticket-chat-form {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+}
+
+#ticket-chat-input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 45px;
+}
+/* Samakan tinggi Chat Customer dengan Riwayat Penanganan */
+#page-tracking.active {
+    align-items: stretch !important;
+}
+
+#page-tracking #tracking-result,
+#page-tracking #customer-ticket-chat:not([hidden]) {
+    align-self: stretch !important;
+    height: 100% !important;
+    min-height: 0 !important;
+}
+
+#page-tracking #customer-ticket-chat:not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: stretch !important;
+    align-items: stretch !important;
+}
+
+#page-tracking #ticket-chat-conversation:not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto !important;
+    height: 100% !important;
+    min-height: 0 !important;
+}
+
+#page-tracking #ticket-chat-messages {
+    flex: 1 1 auto !important;
+    min-height: 200px !important;
+    overflow-y: auto !important;
+}
+/* Menyamakan tinggi panel Chat Customer dengan Riwayat Penanganan */
+#page-tracking #tracking-result {
+    align-self: stretch !important;
+}
+
+#page-tracking #customer-ticket-chat:not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-self: stretch !important;
+    height: auto !important;
+    min-height: 100% !important;
+    box-sizing: border-box;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+}
+
+#page-tracking #ticket-chat-conversation:not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: 100% !important;
+}
+
+#page-tracking #ticket-chat-messages {
+    flex: 1 1 auto !important;
+    min-height: 180px !important;
+    overflow-y: auto !important;
+}
+
+/* CHAT CUSTOMER - TAMPILAN INPUT SEPERTI WHATSAPP */
+.ticket-chat-compose {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.ticket-chat-compose #ticket-chat-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  background: transparent;
+  padding: 10px 8px;
+  margin: 0;
+}
+
+.ticket-chat-clip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.ticket-chat-clip:hover {
+  background: #f1f5f9;
+  color: #2563eb;
+}
+
+.ticket-chat-clip svg {
+  width: 23px;
+  height: 23px;
+}
+
+.ticket-chat-send {
+  flex: 0 0 auto;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
+
+.ticket-chat-send:hover {
+  background: #1d4ed8;
+}
+/* KOTAK CHAT IT SUPPORT */
+#reply-form.reply-row {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100%;
+  gap: 8px;
+}
+
+/* Satu kotak untuk kolom pesan, lampiran, dan kirim */
+#reply-form .reply-input-wrap {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  padding: 10px 12px;
+  background: #fff;
+}
+
+/* Kolom mengetik */
+#reply-form .reply-input-wrap textarea {
+  width: 100%;
+  min-height: 65px;
+  box-sizing: border-box;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  resize: vertical;
+  padding: 5px;
+  background: transparent;
+}
+
+/* Baris ikon di dalam kotak */
+#reply-form .reply-input-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+/* Ikon paperclip */
+#reply-form .it-reply-clip {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  color: #64748b;
+  cursor: pointer;
+}
+
+/* Tombol kirim */
+#reply-form .reply-input-actions button[type="submit"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 50%;
+  background: #16a34a;
+  color: white;
+  cursor: pointer;
+}
+
+#reply-form .reply-input-actions button:hover {
+  background: #15803d;
+}
+
+/* Preview lampiran tetap di bawah kotak */
+#reply-form #it-reply-preview {
+  width: 100%;
+}
+
+/* =========================================
+   FINAL FIX - TINGGI CHAT TRACKING SEJAJAR
+   ========================================= */
+
+@media (min-width: 701px) {
+
+  /* Kedua kolom dibuat sama tinggi */
+  #page-tracking.active {
+    align-items: stretch !important;
+  }
+
+  #page-tracking #tracking-result,
+  #page-tracking #customer-ticket-chat:not([hidden]) {
+    height: 100% !important;
+    min-height: 0 !important;
+    align-self: stretch !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Panel chat mengikuti tinggi kolom */
+  #page-tracking #customer-ticket-chat:not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+    padding: 0 !important;
+  }
+
+  /* Percakapan memenuhi panel */
+  #page-tracking #ticket-chat-conversation:not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto !important;
+    height: 100% !important;
+    min-height: 0 !important;
+  }
+
+  /* Pesan bisa di-scroll, bukan memperpanjang kotak */
+  #page-tracking #ticket-chat-messages {
+    flex: 1 1 0 !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+  }
+
+  /* Header dan kolom kirim pesan tetap terlihat */
+  #page-tracking .ticket-chat-header,
+  #page-tracking #ticket-chat-form {
+    flex-shrink: 0 !important;
+  }
+}
+
+/* Panel Analysis & Execution sejajar sampai Status Tiket */
+@media (min-width: 851px) {
+  #ticket-detail .analysis-detail-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    align-items: stretch !important;
+    gap: 20px;
+  }
+
+  #ticket-detail .analysis-detail-grid > .analysis-ticket-info,
+  #ticket-detail .analysis-detail-grid > .analysis-chat-panel {
+    box-sizing: border-box !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    align-self: stretch !important;
+  }
+
+  #ticket-detail .analysis-chat-panel {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+  }
+
+  #ticket-detail #ticket-chat-history {
+    flex: 1 1 0 !important;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+  }
+
+  #ticket-detail #reply-form {
+    flex: 0 0 auto !important;
+  }
+}
+
+.unread-count-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 7px;
+  border-radius: 14px;
+  background: #e53935;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ==========================================
+   DTS HELPDESK - MODERN BLUE CORPORATE DESIGN
+   CSS tambahan - HTML dan JavaScript tetap
+========================================== */
+
+:root {
+  --dts-navy: #092b59;
+  --dts-blue: #1265d8;
+  --dts-bright: #2588f5;
+  --dts-light: #eaf3ff;
+  --dts-white: #ffffff;
+  --dts-text: #183153;
+  --dts-muted: #64748b;
+  --dts-shadow: 0 12px 35px rgba(15, 55, 105, 0.09);
+}
+
+/* Background */
+body {
+  background: #f3f7fc;
+  color: var(--dts-text);
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+}
+
+/* HEADER */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.96);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid #e6edf6;
+  box-shadow: 0 3px 15px rgba(15, 45, 85, 0.04);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--dts-navy);
+  font-size: 22px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.brand b {
+  color: var(--dts-blue);
+}
+
+.headset {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 14px;
+  color: white;
+  background: linear-gradient(135deg, #1265d8, #39a0ff);
+  box-shadow: 0 5px 15px rgba(18,101,216,.25);
+}
+
+.topbar nav {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.topbar nav a {
+  padding: 11px 16px;
+  color: #475569;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 9px;
+  transition: .25s ease;
+}
+
+.topbar nav a:hover,
+.topbar nav a.active {
+  color: var(--dts-blue);
+  background: var(--dts-light);
+}
+
+.topbar nav .it-nav {
+  color: white;
+  background: var(--dts-blue);
+  box-shadow: 0 4px 12px rgba(18,101,216,.2);
+}
+
+.topbar nav .it-nav:hover {
+  background: var(--dts-navy);
+  color: white;
+}
+
+/* MAIN */
+.shell {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+  padding: 35px 0 65px;
+}
+
+#page-beranda {
+  position: relative;
+}
+
+/* HERO SECTION */
+#page-beranda .hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 340px;
+  padding: 75px 65px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  border-radius: 25px;
+  color: white;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(66,166,255,.5), transparent 30%),
+    radial-gradient(circle at 70% 100%, rgba(21,114,226,.5), transparent 40%),
+    linear-gradient(120deg, #082752 0%, #0d4a99 55%, #1677e8 100%);
+  box-shadow: 0 18px 45px rgba(8,55,112,.2);
+}
+
+#page-beranda .hero::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: 8%;
+  top: -130px;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px rgba(255,255,255,.035),
+    0 0 0 75px rgba(255,255,255,.025);
+}
+
+#page-beranda .hero::after {
+  content: "IT SUPPORT";
+  position: absolute;
+  right: 7%;
+  bottom: 45px;
+  color: rgba(255,255,255,.12);
+  font-size: clamp(25px, 4vw, 48px);
+  font-weight: 800;
+  letter-spacing: 5px;
+  pointer-events: none;
+}
+
+#page-beranda .hero h1 {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+  margin: 0 0 20px;
+  font-size: clamp(34px, 4.5vw, 52px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -.8px;
+  color: white;
+}
+
+#page-beranda .hero p {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.9;
+  color: #e2efff;
+}
+
+/* THREE SERVICE CARDS */
+#page-beranda .three-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin: 30px 0 55px;
+}
+
+#page-beranda .three-cards article {
+  position: relative;
+  padding: 29px 25px;
+  background: white;
+  border: 1px solid #e6edf7;
+  border-radius: 18px;
+  box-shadow: var(--dts-shadow);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+#page-beranda .three-cards article:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(15,65,125,.13);
+  border-color: #c6ddff;
+}
+
+#page-beranda .three-cards article b {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--dts-blue);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+#page-beranda .three-cards article p {
+  margin: 0;
+  color: var(--dts-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* PROCESS SECTION */
+#page-beranda .process {
+  padding: 38px;
+  background: white;
+  border: 1px solid #e7edf6;
+  border-radius: 22px;
+  box-shadow: var(--dts-shadow);
+}
+
+#page-beranda .process h3 {
+  margin: 0 0 30px;
+  color: var(--dts-navy);
+  font-size: 25px;
+  font-weight: 750;
+}
+
+#page-beranda .process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+#page-beranda .process-grid article {
+  padding: 23px 18px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #f0f6ff, #ffffff);
+  border: 1px solid #e0ebfa;
+  transition: .25s ease;
+}
+
+#page-beranda .process-grid article:hover {
+  background: #e7f1ff;
+  transform: translateY(-4px);
+}
+
+#page-beranda .process-grid article b {
+  color: #1265d8;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+#page-beranda .process-grid article p {
+  margin-bottom: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* CHAT BUTTON */
+#chat-toggle {
+  background: linear-gradient(135deg, #1265d8, #329aff);
+  box-shadow: 0 8px 22px rgba(18,101,216,.3);
+  border: none;
+  transition: .25s ease;
+}
+
+#chat-toggle:hover {
+  transform: translateY(-4px);
+}
+
+.chat-header {
+  background: linear-gradient(120deg, #092b59, #1677e8);
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  padding: 30px 20px;
+  text-align: center;
+  background: #092b59;
+  color: #dceaff;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 850px) {
+  .topbar {
+    padding: 15px 4%;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+
+  .topbar nav {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .topbar nav a {
+    white-space: nowrap;
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  #page-beranda .hero {
+    padding: 55px 35px;
+  }
+
+  #page-beranda .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 600px) {
+  .shell {
+    width: 92%;
+    padding-top: 20px;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .headset {
+    width: 40px;
+    height: 40px;
+  }
+
+  #page-beranda .hero {
+    min-height: 300px;
+    padding: 40px 25px;
+    border-radius: 19px;
+  }
+
+  #page-beranda .hero h1 {
+    font-size: 34px;
+  }
+
+  #page-beranda .hero p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  #page-beranda .hero p br.desktop {
+    display: none;
+  }
+
+  #page-beranda .hero::after {
+    font-size: 22px;
+    right: 20px;
+    bottom: 18px;
+  }
+
+  #page-beranda .three-cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin: 22px 0 35px;
+  }
+
+  #page-beranda .three-cards article {
+    padding: 23px;
+  }
+
+  #page-beranda .process {
+    padding: 24px 18px;
+  }
+
+  #page-beranda .process h3 {
+    font-size: 21px;
+  }
+
+  #page-beranda .process-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+/* ==========================================
+   DTS HELPDESK - MODERN BLUE CORPORATE DESIGN
+   CSS tambahan - HTML dan JavaScript tetap
+========================================== */
+
+:root {
+  --dts-navy: #092b59;
+  --dts-blue: #1265d8;
+  --dts-bright: #2588f5;
+  --dts-light: #eaf3ff;
+  --dts-white: #ffffff;
+  --dts-text: #183153;
+  --dts-muted: #64748b;
+  --dts-shadow: 0 12px 35px rgba(15, 55, 105, 0.09);
+}
+
+/* Background */
+body {
+  background: #f3f7fc;
+  color: var(--dts-text);
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+}
+
+/* HEADER */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.96);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid #e6edf6;
+  box-shadow: 0 3px 15px rgba(15, 45, 85, 0.04);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--dts-navy);
+  font-size: 22px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.brand b {
+  color: var(--dts-blue);
+}
+
+.headset {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 14px;
+  color: white;
+  background: linear-gradient(135deg, #1265d8, #39a0ff);
+  box-shadow: 0 5px 15px rgba(18,101,216,.25);
+}
+
+.topbar nav {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.topbar nav a {
+  padding: 11px 16px;
+  color: #475569;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 9px;
+  transition: .25s ease;
+}
+
+.topbar nav a:hover,
+.topbar nav a.active {
+  color: var(--dts-blue);
+  background: var(--dts-light);
+}
+
+.topbar nav .it-nav {
+  color: white;
+  background: var(--dts-blue);
+  box-shadow: 0 4px 12px rgba(18,101,216,.2);
+}
+
+.topbar nav .it-nav:hover {
+  background: var(--dts-navy);
+  color: white;
+}
+
+/* MAIN */
+.shell {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+  padding: 35px 0 65px;
+}
+
+#page-beranda {
+  position: relative;
+}
+
+/* HERO SECTION */
+#page-beranda .hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 340px;
+  padding: 75px 65px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  border-radius: 25px;
+  color: white;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(66,166,255,.5), transparent 30%),
+    radial-gradient(circle at 70% 100%, rgba(21,114,226,.5), transparent 40%),
+    linear-gradient(120deg, #082752 0%, #0d4a99 55%, #1677e8 100%);
+  box-shadow: 0 18px 45px rgba(8,55,112,.2);
+}
+
+#page-beranda .hero::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: 8%;
+  top: -130px;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px rgba(255,255,255,.035),
+    0 0 0 75px rgba(255,255,255,.025);
+}
+
+#page-beranda .hero::after {
+  content: "IT SUPPORT";
+  position: absolute;
+  right: 7%;
+  bottom: 45px;
+  color: rgba(255,255,255,.12);
+  font-size: clamp(25px, 4vw, 48px);
+  font-weight: 800;
+  letter-spacing: 5px;
+  pointer-events: none;
+}
+
+#page-beranda .hero h1 {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+  margin: 0 0 20px;
+  font-size: clamp(34px, 4.5vw, 52px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -.8px;
+  color: white;
+}
+
+#page-beranda .hero p {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.9;
+  color: #e2efff;
+}
+
+/* THREE SERVICE CARDS */
+#page-beranda .three-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin: 30px 0 55px;
+}
+
+#page-beranda .three-cards article {
+  position: relative;
+  padding: 29px 25px;
+  background: white;
+  border: 1px solid #e6edf7;
+  border-radius: 18px;
+  box-shadow: var(--dts-shadow);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+#page-beranda .three-cards article:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(15,65,125,.13);
+  border-color: #c6ddff;
+}
+
+#page-beranda .three-cards article b {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--dts-blue);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+#page-beranda .three-cards article p {
+  margin: 0;
+  color: var(--dts-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* PROCESS SECTION */
+#page-beranda .process {
+  padding: 38px;
+  background: white;
+  border: 1px solid #e7edf6;
+  border-radius: 22px;
+  box-shadow: var(--dts-shadow);
+}
+
+#page-beranda .process h3 {
+  margin: 0 0 30px;
+  color: var(--dts-navy);
+  font-size: 25px;
+  font-weight: 750;
+}
+
+#page-beranda .process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+#page-beranda .process-grid article {
+  padding: 23px 18px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #f0f6ff, #ffffff);
+  border: 1px solid #e0ebfa;
+  transition: .25s ease;
+}
+
+#page-beranda .process-grid article:hover {
+  background: #e7f1ff;
+  transform: translateY(-4px);
+}
+
+#page-beranda .process-grid article b {
+  color: #1265d8;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+#page-beranda .process-grid article p {
+  margin-bottom: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* CHAT BUTTON */
+#chat-toggle {
+  background: linear-gradient(135deg, #1265d8, #329aff);
+  box-shadow: 0 8px 22px rgba(18,101,216,.3);
+  border: none;
+  transition: .25s ease;
+}
+
+#chat-toggle:hover {
+  transform: translateY(-4px);
+}
+
+.chat-header {
+  background: linear-gradient(120deg, #092b59, #1677e8);
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  padding: 30px 20px;
+  text-align: center;
+  background: #092b59;
+  color: #dceaff;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 850px) {
+  .topbar {
+    padding: 15px 4%;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+
+  .topbar nav {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .topbar nav a {
+    white-space: nowrap;
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  #page-beranda .hero {
+    padding: 55px 35px;
+  }
+
+  #page-beranda .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 600px) {
+  .shell {
+    width: 92%;
+    padding-top: 20px;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .headset {
+    width: 40px;
+    height: 40px;
+  }
+
+  #page-beranda .hero {
+    min-height: 300px;
+    padding: 40px 25px;
+    border-radius: 19px;
+  }
+
+  #page-beranda .hero h1 {
+    font-size: 34px;
+  }
+
+  #page-beranda .hero p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  #page-beranda .hero p br.desktop {
+    display: none;
+  }
+
+  #page-beranda .hero::after {
+    font-size: 22px;
+    right: 20px;
+    bottom: 18px;
+  }
+
+  #page-beranda .three-cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin: 22px 0 35px;
+  }
+
+  #page-beranda .three-cards article {
+    padding: 23px;
+  }
+
+  #page-beranda .process {
+    padding: 24px 18px;
+  }
+
+  #page-beranda .process h3 {
+    font-size: 21px;
+  }
+
+  #page-beranda .process-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+#page-beranda .hero-dts-image {
+  position: absolute;
+  right: 5%;
+  top: 44%;
+  transform: translateY(-50%);
+  width: 80%;
+  max-width: 450px;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  mix-blend-mode: multiply;
+
+  animation: dtsFloating 3s ease-in-out infinite;
+}
+
+@keyframes dtsFloating {
+  0%, 100% {
+    transform: translateY(-50%);
+  }
+  50% {
+    transform: translateY(calc(-50% - 8px));
+  }
+}
+@keyframes homeOpening {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+#page-beranda.active {
+  animation: homeOpening 0.8s ease-out both;
+}
+/* FIX FINAL KOTAK STATISTIK DASHBOARD */
+#page-dashboard .ticket-stats {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  width: 100% !important;
+  gap: 14px !important;
+}
+
+#page-dashboard .ticket-stats > .ticket-stat {
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  width: 100% !important;
+}
+
+/* =========================================
+   FINAL FIX - SELURUH WEBSITE FULL WIDTH
+   ========================================= */
+
+.shell {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 25px 30px 40px !important;
+}
+
+/* Pastikan halaman mengikuti lebar shell */
+.page,
+.page.active {
+    width: 100%;
+    max-width: none;
+}
+
+/* Beranda memenuhi lebar layar */
+#page-beranda .hero,
+#page-beranda .three-cards,
+#page-beranda .process {
+    width: 100%;
+    max-width: none;
+}
+
+/* Dashboard memenuhi lebar layar */
+#page-dashboard .dashboard-panel,
+#page-dashboard .dashboard-columns,
+#page-dashboard #table-container {
+    width: 100%;
+    max-width: none;
+}
+
+/* Tracking memenuhi lebar layar */
+#page-tracking .tracking-head,
+#page-tracking #tracking-result {
+    width: 100%;
+    max-width: none;
+}
+
+/* Form dan halaman lainnya */
+.form-layout,
+.white-panel,
+.tracking-summary {
+    width: 100%;
+    max-width: none;
+}
+
+/* Tampilan HP tetap responsif */
+@media (max-width: 600px) {
+    .shell {
+        padding: 15px 12px 25px !important;
+    }
+}
+
+/* ==================================
+   TRACKING TIKET - LOGIN VERIFICATION
+================================== */
+
+.tracking-login-card {
+  max-width: 460px;
+  width: calc(100% - 40px);
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 35px 32px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+  text-align: center;
+}
+
+.tracking-login-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  border-radius: 50%;
+  font-size: 30px;
+}
+
+.tracking-login-card h1 {
+  font-size: 25px;
+  margin: 0 0 10px;
+  color: #172b4d;
+}
+
+.tracking-login-desc {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 26px;
+}
+
+.tracking-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  text-align: left;
+}
+
+.tracking-login-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.tracking-login-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+  font-size: 14px;
+  outline: none;
+}
+
+.tracking-login-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.tracking-login-form button {
+  width: 100%;
+  margin-top: 5px;
+  padding: 14px;
+  border-radius: 9px;
+  font-weight: 600;
+}
+
+.tracking-security {
+  margin-top: 22px;
+  padding-top: 17px;
+  border-top: 1px solid #e5e7eb;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .tracking-login-card {
+    margin: 25px 10px;
+    padding: 28px 20px;
+  }
+
+  .tracking-login-card h1 {
+    font-size: 22px;
+  }
+}
+.ticket-info-row {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.ticket-info-row strong,
+.ticket-description-item strong {
+  font-weight: 700;
+  color: #334155;
+}
+
+.ticket-info-row span,
+.ticket-description-item p {
+  font-weight: 400;
+  color: #475569;
+}
+
+.ticket-description-item {
+  margin-bottom: 16px;
+}
+
+.ticket-description-item p {
+  margin: 6px 0 0;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   DETAIL TIKET BERHASIL DIBUAT
+===================================== */
+
+#success-info .info-row {
+    display: grid !important;
+    grid-template-columns: 220px minmax(0, 1fr);
+    align-items: start;
+    column-gap: 20px;
+    padding: 10px 0;
+    border-bottom: 1px dashed #cbd5e1;
+    box-sizing: border-box;
+}
+
+#success-info .info-row strong {
+    font-size: 13px;
+    font-weight: 600;
+    color: #16345f;
+    line-height: 1.6;
+}
+
+#success-info .info-value {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    min-width: 0;
+    font-size: 13px;
+    font-weight: 400;
+    color: #315b91;
+    line-height: 1.7;
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+/* Khusus deskripsi dan bantuan */
+#success-info .info-row-long .info-value {
+    max-width: 650px;
+    text-align: left;
+    line-height: 1.8;
+    padding-right: 5px;
+}
+
+/* Tampilan HP */
+@media (max-width: 768px) {
+    #success-info .info-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+        padding: 12px 0;
+    }
+
+    #success-info .info-value {
+        max-width: 100%;
+    }
+}
+
+/* FORMAT DETAIL TIKET - SUCCESS */
+#success-info .info-row {
+    display: grid !important;
+    grid-template-columns: 190px 10px minmax(0, 1fr) !important;
+    column-gap: 0 !important;
+    align-items: start !important;
+    padding: 7px 0 !important;
+}
+
+#success-info .info-row strong {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+#success-info .info-row strong::after {
+    content: "" !important;
+}
+
+#success-info .info-row strong {
+    position: relative;
+}
+
+#success-info .info-row strong::before {
+    content: ":" !important;
+    position: absolute;
+    left: 190px;
+}
+
+#success-info .info-row .info-value {
+    grid-column: 3 !important;
+    display: block !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    white-space: pre-wrap !important;
+    overflow-wrap: anywhere !important;
+    line-height: 1.5 !important;
+}
+
+@media (max-width: 600px) {
+    #success-info .info-row {
+        grid-template-columns: 130px 10px minmax(0, 1fr) !important;
+    }
+
+    #success-info .info-row strong::before {
+        left: 130px;
+    }
+}
+/* FORMAT DETAIL TIKET - SUCCESS */
+#success-info .info-row {
+    display: grid !important;
+    grid-template-columns: 190px minmax(0, 1fr) !important;
+    column-gap: 0 !important;
+    align-items: start !important;
+    padding: 7px 0 !important;
+}
+
+/* LABEL */
+#success-info .info-row > strong {
+    display: block !important;
+    width: 190px !important;
+    position: relative !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* TITIK DUA */
+#success-info .info-row > strong::before {
+    content: ":" !important;
+    position: absolute !important;
+    right: 0 !important;
+}
+
+/* JAWABAN */
+#success-info .info-row > .info-value {
+    grid-column: 2 !important;
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 0 0 10px !important;
+    text-align: left !important;
+    white-space: pre-wrap !important;
+    overflow-wrap: anywhere !important;
+    line-height: 1.5 !important;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 600px) {
+    #success-info .info-row {
+        grid-template-columns: 130px minmax(0, 1fr) !important;
+    }
+
+    #success-info .info-row > strong {
+        width: 130px !important;
+    }
+}
+
+/* =========================================
+   DTS HELPDESK - HOMEPAGE CORPORATE DESIGN
+   ========================================= */
+
+#page-beranda {
+  gap: 24px;
+}
+
+/* Warna dan elemen umum */
+.dts-label {
+  display: inline-block;
+  color: #0875b9;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.dts-section-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.dts-section-heading h2 {
+  font-size: 30px;
+  color: #102b46;
+  margin: 0 0 10px;
+}
+
+.dts-section-heading p {
+  color: #64748b;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ABOUT DTS */
+.dts-about {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 25px;
+  padding: 40px;
+  background: #fff;
+  border-radius: 14px;
+  align-items: center;
+  border: 1px solid #e5eaf0;
+}
+
+.dts-about-content h2 {
+  color: #102b46;
+  font-size: 32px;
+  line-height: 1.25;
+  margin: 0 0 15px;
+}
+
+.dts-about-content p {
+  color: #64748b;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.dts-btn {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #0875b9;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.dts-btn:hover {
+  background: #07588d;
+}
+
+.dts-about-highlight {
+  padding: 35px 25px;
+  text-align: center;
+  color: white;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #102b46, #0875b9);
+}
+
+.dts-highlight-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.dts-about-highlight h3 {
+  font-size: 21px;
+  line-height: 1.5;
+  margin: 0 0 10px;
+}
+
+.dts-about-highlight p {
+  color: #dceeff;
+  margin: 0;
+}
+
+/* SERVICE CARDS */
+.dts-services {
+  padding: 35px 25px;
+  background: #f8fafc;
+  border-radius: 14px;
+}
+
+.dts-service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.dts-service-card {
+  background: #fff;
+  padding: 24px 18px;
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+  transition: .2s;
+}
+
+.dts-service-card:hover {
+  transform: translateY(-4px);
+  border-color: #0875b9;
+  box-shadow: 0 8px 22px rgba(16, 43, 70, .08);
+}
+
+.dts-service-icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.dts-service-card h3 {
+  color: #102b46;
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.dts-service-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* SERVICE INFORMATION */
+.dts-service-info {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 35px;
+  padding: 35px;
+  background: #fff;
+  border-radius: 14px;
+  align-items: center;
+  border: 1px solid #e5eaf0;
+}
+
+.dts-service-info h2 {
+  color: #102b46;
+  font-size: 28px;
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+
+.dts-service-info > div:first-child p {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.dts-info-points > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.dts-info-points > div:last-child {
+  border-bottom: 0;
+}
+
+.dts-info-points span {
+  color: #0875b9;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.dts-info-points p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.dts-info-points b {
+  color: #102b46;
+}
+
+/* FAQ */
+.dts-faq {
+  padding: 35px;
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #e5eaf0;
+}
+
+.dts-faq details {
+  padding: 17px 5px;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.dts-faq details:last-child {
+  border-bottom: 0;
+}
+
+.dts-faq summary {
+  color: #102b46;
+  font-weight: 700;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.dts-faq details p {
+  color: #64748b;
+  line-height: 1.7;
+  margin: 12px 0 0;
+}
+
+/* CONTACT */
+.dts-contact {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 30px;
+  padding: 35px;
+  background: #102b46;
+  color: white;
+  border-radius: 14px;
+}
+
+.dts-contact h2 {
+  font-size: 27px;
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+
+.dts-contact > div:first-child p {
+  color: #dceeff;
+  line-height: 1.7;
+}
+
+.dts-contact .dts-label {
+  color: #62c3ff;
+}
+
+.dts-contact-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 25px;
+}
+
+.dts-contact-details p {
+  color: #dceeff;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.dts-contact-details b {
+  color: white;
+  font-size: 14px;
+}
+
+.dts-contact-details a {
+  color: #8bd3ff;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.dts-contact-details a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+  .dts-about,
+  .dts-service-info,
+  .dts-contact {
+    grid-template-columns: 1fr;
+  }
+
+  .dts-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .dts-about,
+  .dts-services,
+  .dts-service-info,
+  .dts-faq,
+  .dts-contact {
+    padding: 22px 16px;
+  }
+
+  .dts-about-content h2 {
+    font-size: 25px;
+  }
+
+  .dts-section-heading h2 {
+    font-size: 24px;
+  }
+
+  .dts-service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dts-contact-details {
+    grid-template-columns: 1fr;
+  }
+}
+#page-beranda {
+  gap: 24px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.brand-logo {
+  width: 48px;
+  height: 42px;
+  object-fit: contain;
+  display: block;
+}
+.dts-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.dts-contact-footer {
+  width: 100%;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 20px;
+  margin-top: 10px;
+  color: white;
+}
+
+.dts-contact-footer b {
+  font-size: 14px;
+}
+
+.dts-contact-footer p {
+  margin: 8px 0 0;
+  font-size: 12px;
+}
+@media (max-width: 768px) {
+  .navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+  }
+
+  .navbar-brand img {
+    width: 30px;
+    flex-shrink: 0;
+  }
+
+  .navbar-brand span {
+    line-height: 1.3;
+  }
+}
+/* HANYA SEMBUNYIKAN TOMBOL LAPORKAN KELUHAN */
+#page-beranda .hero-actions a[href="#keluhan"] {
+    display: none !important;
+}
+
+/* DTS SERVICES - 6 SERVICE CARDS */
+.dts-services .dts-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.dts-services .dts-service-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.dts-services .dts-service-card h3 {
+  line-height: 1.4;
+}
+
+.dts-services .dts-service-card p {
+  line-height: 1.7;
+  flex-grow: 1;
+}
+
+.dts-services .dts-service-card a {
+  display: inline-block;
+  margin-top: 18px;
+  text-decoration: none;
+}
+
+.dts-services .dts-service-card a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .dts-services .dts-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dts-services .dts-service-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.service-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  border-radius: 16px;
+  background: #eef4ff;
+  color: #1769aa;
+  font-size: 30px;
+}
+
+/* =================================
+   DTS CUSTOMER SERVICE - MODERN
+================================= */
+
+.dts-customer-service {
+  position: relative;
+  padding: 75px 35px;
+  margin: 45px 0;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f4f8ff, #ffffff);
+  border: 1px solid #e6edf7;
+  border-radius: 22px;
+}
+
+/* Heading */
+
+.dts-cs-heading {
+  max-width: 720px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.dts-cs-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 8px 17px;
+  border-radius: 30px;
+  background: #e4efff;
+  color: #1769aa;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.dts-cs-heading h2 {
+  margin: 0 0 16px;
+  color: #142d4e;
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.dts-cs-heading p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Card Grid */
+
+.dts-cs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Individual Card */
+
+.dts-cs-card {
+  position: relative;
+  padding: 35px 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e7edf5;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(20, 45, 78, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dts-cs-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 16px 35px rgba(20, 45, 78, 0.11);
+}
+
+/* Icon */
+
+.dts-cs-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 22px;
+  border-radius: 20px;
+  background: #edf4ff;
+  color: #1769aa;
+  font-size: 29px;
+}
+
+/* Number */
+
+.dts-cs-number {
+  display: block;
+  margin-bottom: 12px;
+  color: #1769aa;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* Card Text */
+
+.dts-cs-card h3 {
+  margin: 0 0 13px;
+  color: #142d4e;
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.dts-cs-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Responsive Tablet */
+
+@media (max-width: 850px) {
+  .dts-cs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Responsive Mobile */
+
+@media (max-width: 580px) {
+  .dts-customer-service {
+    padding: 50px 18px;
+    margin: 30px 0;
+    border-radius: 16px;
+  }
+
+  .dts-cs-heading {
+    margin-bottom: 30px;
+  }
+
+  .dts-cs-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .dts-cs-card {
+    padding: 30px 22px;
+  }
+}
+
+/* Customer Service - Font Adjustment */
+
+.dts-cs-heading h2 {
+  font-size: 26px;
+}
+
+.dts-cs-heading p {
+  font-size: 14px;
+}
+
+.dts-cs-card h3 {
+  font-size: 16px;
+}
+
+.dts-cs-card p {
+  font-size: 13px;
+}
+
+.dts-cs-number {
+  font-size: 13px;
+}
+
+.dts-cs-label {
+  font-size: 11px;
+}
+
+/* =================================
+   DTS FAQ - MODERN
+================================= */
+
+.dts-faq {
+  padding: 55px 30px;
+  margin: 35px 0;
+  background: #f5f8fd;
+  border: 1px solid #e6edf7;
+  border-radius: 20px;
+}
+
+.dts-faq .dts-section-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dts-faq .dts-section-heading h2 {
+  color: #142d4e;
+  font-size: 26px;
+  margin: 10px 0;
+}
+
+.dts-faq .dts-section-heading p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.dts-faq details {
+  background: #fff;
+  border: 1px solid #e7edf5;
+  border-radius: 12px;
+  padding: 17px 20px;
+  margin-bottom: 12px;
+  transition: box-shadow .25s ease;
+}
+
+.dts-faq details:hover {
+  box-shadow: 0 6px 18px rgba(20,45,78,.07);
+}
+
+.dts-faq summary {
+  color: #142d4e;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dts-faq details p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 13px 0 0;
+}
+
+
+/* =================================
+   DTS CONTACT - MODERN
+================================= */
+
+.dts-contact {
+  padding: 45px 30px 25px;
+  margin: 35px 0;
+  background: linear-gradient(135deg, #f5f8fd, #ffffff);
+  border: 1px solid #e6edf7;
+  border-radius: 20px;
+}
+
+.dts-contact-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 30px;
+}
+
+.dts-contact-heading h2 {
+  color: #142d4e;
+  font-size: 26px;
+  line-height: 1.4;
+  margin: 12px 0;
+}
+
+.dts-contact-heading p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.dts-contact-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.dts-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e7edf5;
+  border-radius: 14px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.dts-contact-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(20,45,78,.08);
+}
+
+.dts-contact-item > i {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  background: #edf4ff;
+  color: #1769aa;
+  font-size: 18px;
+}
+
+.dts-contact-item b {
+  color: #142d4e;
+  font-size: 14px;
+}
+
+.dts-contact-item p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 7px 0 0;
+}
+
+.dts-contact-item a {
+  color: #1769aa;
+  text-decoration: none;
+}
+
+.dts-contact-item a:hover {
+  text-decoration: underline;
+}
+
+.dts-contact-footer {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e3eaf3;
+  text-align: center;
+}
+
+.dts-contact-footer b {
+  color: #142d4e;
+  font-size: 14px;
+}
+
+.dts-contact-footer p {
+  color: #64748b;
+  font-size: 12px;
+  margin: 6px 0 0;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .dts-faq,
+  .dts-contact {
+    padding: 35px 16px;
+  }
+
+  .dts-contact-details {
+    grid-template-columns: 1fr;
+  }
+
+  .dts-faq .dts-section-heading h2,
+  .dts-contact-heading h2 {
+    font-size: 22px;
+  }
+}
+
+/* ===== DTS HELPDESK - FORM KELUHAN ===== */
+
+#page-keluhan {
+  padding: 35px 20px 50px;
+}
+
+#page-keluhan .form-layout {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+#page-keluhan .form-col {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(20, 50, 90, 0.08);
+  border: 1px solid #e8edf5;
+}
+
+#page-keluhan .form-col h2 {
+  color: #174a83;
+  font-size: 21px;
+  margin: 0 0 25px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #eaf1f9;
+}
+
+#page-keluhan .form-col label {
+  display: block;
+  color: #344054;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 17px;
+}
+
+#page-keluhan .form-col input:not([type="file"]),
+#page-keluhan .form-col select,
+#page-keluhan .form-col textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 8px;
+  padding: 12px 14px;
+  border: 1px solid #d8e0eb;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #344054;
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#page-keluhan .form-col input:focus,
+#page-keluhan .form-col select:focus,
+#page-keluhan .form-col textarea:focus {
+  border-color: #2878c7;
+  box-shadow: 0 0 0 3px rgba(40, 120, 199, 0.10);
+}
+
+#page-keluhan .form-col textarea {
+  resize: vertical;
+  min-height: 105px;
+}
+
+#page-keluhan .form-col input[type="file"] {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+#page-keluhan .hint {
+  color: #667085;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 12px 0 20px;
+}
+
+#page-keluhan .submit-btn {
+  width: 100%;
+  border-radius: 9px;
+  padding: 13px 18px;
+  font-weight: 600;
+}
+
+/* Tampilan HP */
+@media (max-width: 768px) {
+  #page-keluhan {
+    padding: 20px 12px 35px;
+  }
+
+  #page-keluhan .form-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  #page-keluhan .form-col {
+    padding: 22px 18px;
+  }
+
+  #page-keluhan .form-col h2 {
+    font-size: 19px;
+  }
+}
+
+/* ===== FORM KELUHAN LEBIH LEBAR ===== */
+
+#page-keluhan {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  padding: 35px 30px 50px;
+}
+
+#page-keluhan .form-layout {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  box-sizing: border-box;
+}
+
+#page-keluhan .form-col {
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Layar besar */
+@media (min-width: 1400px) {
+  #page-keluhan .form-layout {
+    max-width: 1600px;
+  }
+}
+
+/* HP */
+@media (max-width: 768px) {
+  #page-keluhan {
+    padding: 20px 12px 35px;
+  }
+
+  #page-keluhan .form-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Hilangkan background dan dekorasi wadah form */
+#page-keluhan {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding-top: 25px;
+}
+
+/* Hilangkan kotak pembungkus form jika ada */
+#page-keluhan .form-layout {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0;
+}
+
+#page-keluhan .attachment-label {
+  background: #ffffff !important;
+}
+
+#page-keluhan .attachment-label input[type="file"] {
+  background: #ffffff !important;
+}
+#page-keluhan button[type="submit"] {
+  background: #ffffff !important;
+  color: #174a83 !important;
+}
+/* Samakan tinggi kolom kiri dan kanan */
+#page-keluhan .form-layout {
+  align-items: stretch;
+}
+
+#page-keluhan .form-col {
+  height: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+/* Batasi tinggi daftar file agar kolom kanan tidak terus memanjang */
+#page-keluhan #attachment-list {
+  max-height: 90px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+#success-info .info-row-long {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  column-gap: 10px;
+  align-items: start;
+}
+
+#success-info .info-row-long .info-value {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+#success-info .info-row-long {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  column-gap: 10px;
+  align-items: start;
+}
+
+#success-info .info-row-long .info-value {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+/* =================================
+   DTS TICKET HANDLING PROCESS
+================================= */
+
+.dts-ticket-process {
+  padding: 38px !important;
+  border-radius: 18px;
+  border: 1px solid #e8edf5;
+  background: #ffffff;
+}
+
+.ticket-process-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 38px;
+}
+
+.ticket-process-heading .dts-label {
+  color: #1673c9;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.ticket-process-heading h2 {
+  color: #12365b;
+  font-size: 28px;
+  margin: 12px 0;
+  font-weight: 800;
+}
+
+.ticket-process-heading p {
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ticket-process-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  position: relative;
+}
+
+.ticket-process-step {
+  position: relative;
+  padding: 24px 18px;
+  border: 1px solid #e8edf5;
+  border-radius: 14px;
+  background: #f9fbfe;
+  transition: 0.25s ease;
+}
+
+.ticket-process-step:hover {
+  transform: translateY(-4px);
+  border-color: #9bc9f1;
+  box-shadow: 0 8px 24px rgba(24, 91, 150, 0.08);
+}
+
+.ticket-step-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8f3ff;
+  color: #1673c9;
+  border-radius: 12px;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.ticket-step-number {
+  color: #1673c9;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.ticket-step-content h3 {
+  color: #173b60;
+  font-size: 16px;
+  margin: 9px 0;
+}
+
+.ticket-step-content p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.ticket-process-footer {
+  margin-top: 32px;
+  padding: 22px 24px;
+  background: #f0f7ff;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.ticket-process-footer h3 {
+  color: #173b60;
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.ticket-process-footer p {
+  color: #718096;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.ticket-process-footer .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .ticket-process-timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .dts-ticket-process {
+    padding: 22px 16px !important;
+  }
+
+  .ticket-process-heading h2 {
+    font-size: 23px;
+  }
+
+  .ticket-process-timeline {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .ticket-process-step {
+    padding: 20px;
+  }
+
+  .ticket-process-footer {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .ticket-process-footer .btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+#success-info.white-panel {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+#success-info .info-row {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+/* Remove grey boxes from ticket details */
+#success-info,
+#success-info.white-panel,
+#success-info .info-row,
+#success-info .info-value {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+/* REMOVE GREY BACKGROUND - TICKET SUCCESS DETAILS */
+#page-success #success-info,
+#page-success #success-info.white-panel {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+#page-success #success-info .info-row,
+#page-success #success-info .info-value {
+    background: transparent !important;
+    background-color: transparent !important;
+    border-left: none !important;
+    border-right: none !important;
+    box-shadow: none !important;
+}
+/* =========================================
+   POSISI TENGAH KARTU VERIFIKASI TRACKING
+   ========================================= */
+#page-tracking.active #tracking-login-card:not([hidden]) {
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  max-width: 520px !important;
+  margin: 24px auto !important;
+  padding: 32px 28px !important;
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 16px !important;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.07) !important;
+  box-sizing: border-box !important;
+  text-align: center !important;
+}
+
+#page-tracking.active .tracking-login-form {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  text-align: left !important;
+}
+
+#page-tracking.active .tracking-login-form label {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+  font-weight: 600 !important;
+}
+
+#page-tracking.active .tracking-login-form input {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 11px 13px !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 9px !important;
+  background: #f8fafc !important;
+}
+
+#page-tracking.active .tracking-login-form .btn.primary {
+  width: 100% !important;
+  padding: 12px 16px !important;
+  border-radius: 9px !important;
+}
+
+#page-tracking.active .tracking-security {
+  margin-top: 18px !important;
+  font-size: 12px !important;
+  color: #64748b !important;
+}
+/* =========================================
+   PERBAIKAN WARNA TEKS SECTION CONTACT DTS
+   ========================================= */
+#page-beranda .dts-contact {
+  background: #ffffff !important;
+  color: #183153 !important;
+  padding: 40px 36px !important;
+  border-radius: 22px !important;
+  margin-top: 32px !important;
+  box-shadow: 0 12px 35px rgba(15, 55, 105, 0.09) !important;
+}
+
+#page-beranda .dts-contact .dts-contact-heading h2 {
+  color: #092b59 !important;
+}
+
+#page-beranda .dts-contact .dts-contact-heading p,
+#page-beranda .dts-contact p {
+  color: #475569 !important;
+  opacity: 1 !important;
+}
+
+#page-beranda .dts-contact a {
+  color: #1265d8 !important;
+}
+/* =========================================
+   FONT NORMAL PADA SELECT CATEGORY FORM KELUHAN
+   ========================================= */
+#page-keluhan select[name="category"],
+#page-keluhan select[name="category"] option {
+  font-weight: 400 !important;
+}
+/* Merapikan baris Attachments dan nilai di #success-info agar sejajar dengan titik dua */
+#success-info .info-row > .info-value {
+  white-space: normal !important;
+  text-indent: 0 !important;
+  margin-left: 0 !important;
+  padding-left: 10px !important;
+}
+
+#success-info .info-row > .info-value > div {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+/* Menyamakan tombol Track Your Ticket dengan gaya tombol di beranda */
+#page-success .ticket-process-footer .btn,
+#page-success .ticket-process-footer .btn.primary {
+  background: #0875b9 !important;
+  color: #ffffff !important;
+  border-radius: 7px !important;
+  font-weight: 700 !important;
+  padding: 12px 22px !important;
+  transition: background-color 0.2s ease !important;
+}
+
+#page-success .ticket-process-footer .btn:hover,
+#page-success .ticket-process-footer .btn.primary:hover {
+  background: #07588d !important;
+  color: #ffffff !important;
+}
+/* Menyamakan warna kartu Verifikasi Tracking Tiket dengan tema Home Page */
+#page-tracking.active #tracking-login-card:not([hidden]) {
+  background: #ffffff;
+  border: 1px solid #e6edf7;
+  box-shadow: 0 12px 35px rgba(15, 55, 105, 0.09);
+}
+
+#page-tracking.active #tracking-login-card .tracking-login-icon {
+  background: #eaf3ff;
+  color: #1265d8;
+}
+
+#page-tracking.active #tracking-login-card h1 {
+  color: #092b59;
+}
+
+#page-tracking.active #tracking-login-card .tracking-login-desc,
+#page-tracking.active #tracking-login-card .tracking-security {
+  color: #64748b;
+}
+
+#page-tracking.active .tracking-login-form label {
+  color: #183153;
+}
+
+#page-tracking.active .tracking-login-form input {
+  background: #f8fbff;
+  border: 1px solid #d8e5f5;
+  color: #183153;
+}
+
+#page-tracking.active .tracking-login-form input:focus {
+  border-color: #1265d8;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(18, 101, 216, 0.12);
+}
+
+#page-tracking.active .tracking-login-form .btn,
+#page-tracking.active .tracking-login-form .btn.primary {
+  background: #1265d8 !important;
+  color: #ffffff !important;
+  border-radius: 9px;
+  font-weight: 700;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#page-tracking.active .tracking-login-form .btn:hover,
+#page-tracking.active .tracking-login-form .btn.primary:hover {
+  background: #092b59 !important;
+  color: #ffffff !important;
+}
+/* =========================================
+   TRACKING RESULT & CHAT - TEMA HOME PAGE
+   ========================================= */
+
+/* Kartu Nomor Tiket (Header Biru Navy seperti Hero Home Page) */
+#page-tracking #tracking-result .tracking-summary {
+  background: linear-gradient(120deg, #082752 0%, #0d4a99 55%, #1677e8 100%) !important;
+  color: #ffffff !important;
+  border-radius: 18px !important;
+  padding: 24px 26px !important;
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  box-shadow: 0 12px 30px rgba(8, 55, 112, 0.16) !important;
+  text-align: left !important;
+}
+
+#page-tracking #tracking-result .tracking-summary > div:first-child {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.5px !important;
+  text-transform: uppercase !important;
+  color: #bfe0ff !important;
+}
+
+#page-tracking #tracking-result .tracking-summary h2 {
+  color: #ffffff !important;
+  font-size: 28px !important;
+  margin: 6px 0 8px !important;
+}
+
+#page-tracking #tracking-result .tracking-summary p {
+  color: #e2efff !important;
+  font-size: 14px !important;
+  margin: 0 !important;
+}
+
+/* Panel Informasi Keluhan & Riwayat Penanganan */
+#page-tracking #tracking-result > .white-panel {
+  background: #ffffff !important;
+  border: 1px solid #e6edf7 !important;
+  border-radius: 18px !important;
+  padding: 24px !important;
+  margin: 0 0 18px 0 !important;
+  box-shadow: 0 12px 35px rgba(15, 55, 105, 0.08) !important;
+}
+
+#page-tracking #tracking-result > .white-panel h3 {
+  color: #092b59 !important;
+  font-size: 19px !important;
+  font-weight: 750 !important;
+  margin: 0 0 14px 0 !important;
+  padding-bottom: 10px !important;
+  border-bottom: 2px solid #eaf3ff !important;
+}
+
+/* Baris info & label */
+#page-tracking #tracking-result .info-row {
+  padding: 10px 0 !important;
+  border-bottom: 1px dashed #dbe6f5 !important;
+  font-size: 14px !important;
+  color: #183153 !important;
+}
+
+#page-tracking #tracking-result .info-row > b:first-child {
+  color: #092b59 !important;
+}
+
+#page-tracking #tracking-result .info-row a {
+  color: #1265d8 !important;
+  font-weight: 600 !important;
+}
+
+/* Rapatkan jarak Deskripsi Masalah & Solusi yang Dibutuhkan */
+#page-tracking #tracking-result .description {
+  margin: 10px 0 !important;
+  padding: 14px 16px !important;
+  background: #f8fbff !important;
+  border: 1px solid #e0ebfa !important;
+  border-radius: 12px !important;
+}
+
+#page-tracking #tracking-result .description-item {
+  margin: 0 0 10px 0 !important;
+}
+
+#page-tracking #tracking-result .description-item:last-child {
+  margin-bottom: 0 !important;
+}
+
+#page-tracking #tracking-result .description-item b {
+  color: #092b59 !important;
+  font-size: 14px !important;
+  margin: 0 0 2px 0 !important;
+  line-height: 1.3 !important;
+}
+
+#page-tracking #tracking-result .description-text {
+  color: #334155 !important;
+  font-size: 14px !important;
+  white-space: pre-line !important;
+  line-height: 1.45 !important;
+  margin: 0 !important;
+}
+
+/* Panel Chat Customer (Kanan) agar serasi dengan Home Page */
+#page-tracking #customer-ticket-chat:not([hidden]) {
+  background: #ffffff !important;
+  border: 1px solid #e6edf7 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 35px rgba(15, 55, 105, 0.08) !important;
+  overflow: hidden !important;
+}
+
+#page-tracking .ticket-chat-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 18px 20px !important;
+  background: linear-gradient(120deg, #092b59, #1677e8) !important;
+  color: #ffffff !important;
+}
+
+#page-tracking .ticket-chat-header h2 {
+  margin: 0 0 3px 0 !important;
+  font-size: 17px !important;
+  color: #ffffff !important;
+}
+
+#page-tracking .ticket-chat-header p {
+  margin: 0 !important;
+  font-size: 12px !important;
+  color: #dceeff !important;
+}
+
+#page-tracking .ticket-chat-header > span {
+  padding: 5px 11px !important;
+  border-radius: 20px !important;
+  background: rgba(255, 255, 255, 0.16) !important;
+  color: #ffffff !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+#page-tracking #ticket-chat-messages {
+  padding: 16px !important;
+  background: #f5f9ff !important;
+}
+
+/* Bubble chat customer & IT */
+#page-tracking .ticket-chat-row.customer .ticket-chat-bubble {
+  background: #1265d8 !important;
+  color: #ffffff !important;
+}
+
+#page-tracking .ticket-chat-row.it .ticket-chat-bubble {
+  background: #ffffff !important;
+  color: #183153 !important;
+  border: 1px solid #dbe6f5 !important;
+}
+
+/* Kotak ketik pesan */
+#page-tracking .ticket-chat-compose {
+  margin: 12px !important;
+  border: 1px solid #d8e5f5 !important;
+  border-radius: 12px !important;
+}
+
+#page-tracking .ticket-chat-send {
+  background: #1265d8 !important;
+  font-weight: 600 !important;
+}
+
+#page-tracking .ticket-chat-send:hover {
+  background: #092b59 !important;
+}
+/* Merapatkan jarak Deskripsi Masalah & Solusi yang Dibutuhkan di halaman tracking */
+#page-tracking #tracking-result .description {
+  padding: 10px 14px !important;
+  margin: 8px 0 !important;
+}
+
+#page-tracking #tracking-result .description-item {
+  margin: 0 0 6px 0 !important;
+}
+
+#page-tracking #tracking-result .description-item:last-child {
+  margin-bottom: 0 !important;
+}
+
+#page-tracking #tracking-result .description-item b {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.25 !important;
+}
+
+#page-tracking #tracking-result .description-text {
+  white-space: normal !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.35 !important;
+}
+/* Merapatkan label & isi (termasuk Judul Masalah) serta membungkus long text ke bawah */
+#page-tracking #tracking-result .info-row {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 8px !important;
+  flex-wrap: nowrap !important;
+}
+
+#page-tracking #tracking-result .info-row > b:first-child {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  white-space: nowrap !important;
+}
+
+#page-tracking #tracking-result .info-row > span,
+#page-tracking #tracking-result .info-row > b:last-child,
+#page-tracking #tracking-result .info-row > div {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+  white-space: normal !important;
+}
+
+/* Merapatkan jarak Deskripsi Masalah & Solusi yang Dibutuhkan serta wrap long text */
+#page-tracking #tracking-result .description {
+  padding: 12px 14px !important;
+  margin: 8px 0 !important;
+}
+
+#page-tracking #tracking-result .description-item {
+  margin: 0 0 8px 0 !important;
+}
+
+#page-tracking #tracking-result .description-item:last-child {
+  margin-bottom: 0 !important;
+}
+
+#page-tracking #tracking-result .description-item b {
+  display: block !important;
+  margin: 0 0 2px 0 !important;
+  line-height: 1.25 !important;
+}
+
+#page-tracking #tracking-result .description-text {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.4 !important;
+  white-space: pre-line !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
+/* Paksa rapatkan jarak Deskripsi Masalah & Solusi yang Dibutuhkan */
+#page-tracking #tracking-result .white-panel .description {
+  padding: 10px 14px !important;
+  margin: 8px 0 !important;
+}
+
+#page-tracking #tracking-result .white-panel .description .description-item {
+  margin: 0 0 8px 0 !important;
+  padding: 0 !important;
+}
+
+#page-tracking #tracking-result .white-panel .description .description-item:last-child {
+  margin-bottom: 0 !important;
+}
+
+#page-tracking #tracking-result .white-panel .description .description-item > b {
+  display: block !important;
+  margin: 0 0 2px 0 !important;
+  padding: 0 !important;
+  line-height: 1.25 !important;
+}
+
+#page-tracking #tracking-result .white-panel .description .description-item > .description-text {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-height: 0 !important;
+  line-height: 1.35 !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
+/* =========================================================
+   PERBAIKAN JARAK DESKRIPSI MASALAH & SOLUSI DIBUTUHKAN
+   ========================================================= */
+
+#page-tracking #tracking-result,
+#page-tracking #tracking-result > .white-panel:first-of-type {
+  height: auto !important;
+  min-height: 0 !important;
+  align-self: start !important;
+}
+
+#page-tracking #tracking-result .white-panel .description {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 24px !important;
+  padding: 16px 18px !important;
+  margin: 12px 0 16px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  flex: none !important;
+}
+
+#page-tracking #tracking-result .white-panel .description .description-item {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#page-tracking #tracking-result .white-panel .description .description-item > b {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #092b59 !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+}
+
+#page-tracking #tracking-result .white-panel .description .description-item > .description-text {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #334155 !important;
+  font-size: 14px !important;
+  line-height: 1.55 !important;
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
+/* =========================================================
+   KUNCI TINGGI CHAT AGAR STAY (TIDAK MELAR KE BAWAH)
+   ========================================================= */
+
+@media (min-width: 701px) {
+  #page-tracking.active {
+    align-items: stretch !important;
+  }
+
+  /* Tinggi baris grid ditentukan oleh kolom kiri (#tracking-result) */
+  #page-tracking #tracking-result {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: stretch !important;
+  }
+
+  #page-tracking #tracking-result > .white-panel:first-of-type {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: start !important;
+  }
+
+  /* Panel chat mengunci tinggi sesuai baris grid dan tidak melar */
+  #page-tracking #customer-ticket-chat:not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-self: stretch !important;
+    height: 100% !important;
+    max-height: 100% !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+  }
+
+  #page-tracking #ticket-chat-conversation:not([hidden]) {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 auto !important;
+    height: 100% !important;
+    max-height: 100% !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+  }
+
+  /* Area pesan terkunci & scroll di dalam tanpa menambah tinggi kotak */
+  #page-tracking #ticket-chat-messages {
+    flex: 1 1 0 !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+  }
+
+  #page-tracking .ticket-chat-header,
+  #page-tracking #ticket-chat-form,
+  #page-tracking #ticket-chat-attachment-list,
+  #page-tracking #ticket-chat-message {
+    flex-shrink: 0 !important;
+  }
+}
+/* =========================================================
+   TEMA PAGE HOME UNTUK HALAMAN LOGIN IT SUPPORT (#page-login)
+   ========================================================= */
+
+#page-login.active {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Banner Selamat Datang dengan nuansa biru korporat Home Page */
+#page-login .welcome-login {
+  position: relative;
+  overflow: hidden;
+  max-width: 820px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 28px;
+  border-radius: 20px;
+  text-align: center;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(66, 166, 255, 0.45), transparent 35%),
+    linear-gradient(120deg, #082752 0%, #0d4a99 55%, #1677e8 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 14px 32px rgba(8, 55, 112, 0.16);
+}
+
+#page-login .welcome-login h1 {
+  margin: 0 0 10px;
+  font-size: clamp(26px, 3.2vw, 34px);
+  font-weight: 800;
+  color: #ffffff;
+}
+
+#page-login .welcome-login p {
+  margin: 0 auto;
+  max-width: 540px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #e2efff;
+}
+
+/* Kartu Login IT Support serasi dengan kartu di Home Page */
+#page-login .login-card {
+  max-width: 820px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 38px 34px;
+  background: #ffffff;
+  border: 1px solid #e6edf7;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(15, 55, 105, 0.08);
+  text-align: center;
+}
+
+#page-login .login-card h2 {
+  margin: 0 0 6px;
+  font-size: 25px;
+  font-weight: 800;
+  color: #092b59;
+}
+
+#page-login .login-card > p {
+  margin: 0 0 28px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+#page-login .login-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: #183153;
+}
+
+/* Input email & password (bukan abu-abu datar lagi) */
+#page-login .login-card input[type="email"],
+#page-login .login-card input[type="password"],
+#page-login .login-card input[type="text"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d8e5f5;
+  border-radius: 10px;
+  background: #f8fbff;
+  color: #183153;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+#page-login .login-card input:focus {
+  border-color: #1265d8;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(18, 101, 216, 0.12);
+}
+
+#page-login .login-card small {
+  display: block;
+  margin: 2px 0 18px;
+  text-align: left;
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Tombol masuk biru utama seperti gaya DTS */
+#page-login .login-card .btn,
+#page-login .login-card .btn.primary {
+  min-width: 280px;
+  margin: 16px auto 12px;
+  padding: 13px 22px;
+  border-radius: 10px;
+  background: #1265d8 !important;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(18, 101, 216, 0.22);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#page-login .login-card .btn:hover,
+#page-login .login-card .btn.primary:hover {
+  background: #092b59 !important;
+  color: #ffffff !important;
+  transform: translateY(-1px);
+}
+
+#page-login .login-card .center {
+  text-align: center;
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  #page-login .welcome-login {
+    padding: 24px 18px;
+    border-radius: 16px;
+  }
+
+  #page-login .login-card {
+    padding: 26px 18px;
+    border-radius: 16px;
+  }
+
+  #page-login .login-card .btn,
+  #page-login .login-card .btn.primary {
+    min-width: 0;
+    width: 100%;
+  }
+}
+/* ==========================================
+   DASHBOARD IT - WARNA & BENTUK KOTAK SENADA BERANDA
+   (Tanpa mengubah struktur / logika)
+========================================== */
+
+/* Search bar & tombol Keluar */
+#page-dashboard .dashboard-search input#it-search {
+  background: #ffffff !important;
+  color: #142d4e;
+  border: 1px solid #d8e5f5 !important;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(15, 55, 105, 0.05);
+}
+
+#page-dashboard .dashboard-search input#it-search:focus {
+  outline: none;
+  border-color: #0875b9 !important;
+  box-shadow: 0 0 0 3px rgba(8, 117, 185, 0.12);
+}
+
+#page-dashboard #logout.btn {
+  background: #dc2626;
+  color: #ffffff;
+  border: 1px solid #dc2626;
+  border-radius: 10px;
+  padding: 11px 18px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.2);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+#page-dashboard #logout.btn:hover {
+  background: #b91c1c;
+  color: #ffffff;
+  border-color: #b91c1c;
+}
+
+/* Kotak statistik (Analysis, Closed, Chat Customer Belum Dibaca) */
+#page-dashboard .ticket-stat {
+  background: #ffffff;
+  border: 1px solid #e6edf7;
+  border-radius: 16px;
+  padding: 16px 14px !important;
+  box-shadow: 0 12px 35px rgba(15, 55, 105, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+#page-dashboard .ticket-stat:hover {
+  transform: translateY(-3px);
+  border-color: #9bc9f1;
+  box-shadow: 0 16px 32px rgba(15, 65, 125, 0.11);
+}
+
+#page-dashboard .ticket-stat span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+#page-dashboard .ticket-stat strong {
+  color: #092b59;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+/* Panel utama & tab Analysis / Closed */
+#page-dashboard .dashboard-panel {
+  background: #ffffff;
+  border: 1px solid #e7edf6;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 12px 35px rgba(15, 55, 105, 0.08);
+}
+
+#page-dashboard .tabs {
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+#page-dashboard .tabs button {
+  background: #f0f6ff;
+  color: #475569;
+  border: 1px solid #dce8fa;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#page-dashboard .tabs button:hover {
+  background: #eaf3ff;
+  color: #0875b9;
+}
+
+#page-dashboard .tabs button.active {
+  background: linear-gradient(135deg, #092b59, #0875b9);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 6px 16px rgba(8, 117, 185, 0.22);
+}
+
+/* Tabel daftar tiket & tombol Detail */
+#page-dashboard #table-container {
+  background: #ffffff;
+  border: 1px solid #e6edf7;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(15, 55, 105, 0.05);
+  margin-top: 8px;
+}
+
+#page-dashboard #table-container th {
+  background: #eaf3ff;
+  color: #092b59;
+  border: none;
+  border-bottom: 1px solid #d5e5fc;
+  padding: 12px 14px;
+  font-weight: 700;
+}
+
+#page-dashboard #table-container td {
+  border: none;
+  border-bottom: 1px solid #eef3fa;
+  color: #142d4e;
+  padding: 11px 14px;
+}
+
+#page-dashboard #table-container tbody tr:last-child td {
+  border-bottom: none;
+}
+
+#page-dashboard #table-container tbody tr:hover {
+  background: #f4f8ff;
+}
+
+#page-dashboard .ticket-table-row.selected {
+  background: #eaf3ff;
+}
+
+#page-dashboard .ticket-table-row td:last-child button {
+  background: #0875b9;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(8, 117, 185, 0.2);
+  transition: background-color 0.2s ease;
+}
+
+#page-dashboard .ticket-table-row td:last-child button:hover {
+  background: #07588d;
+}
+
+/* Kartu tiket (jika mode card dipakai) & status pill */
+#page-dashboard .ticket-card {
+  background: #f8fbff;
+  border: 1px solid #e2ecfa;
+  border-radius: 14px;
+}
+
+#page-dashboard .ticket-card.selected {
+  border-color: #0875b9;
+  background: #eaf3ff;
+}
+
+#page-dashboard .status-pill {
+  background: #eaf3ff;
+  color: #0875b9;
+  border-radius: 8px;
+  font-weight: 700;
+}
+/* =========================================================
+   MENGURANGI EFEK KOTAK BERLAPIS (LAYERED) DI DETAIL TIKET
+   ========================================================= */
+
+/* Kolom kiri: hilangkan kotak pembungkus abu-abu berlapis di dalam */
+#ticket-detail .analysis-ticket-info .description {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 4px 0 !important;
+  box-shadow: none !important;
+}
+
+#ticket-detail .analysis-ticket-info .ticket-description-item {
+  padding: 10px 0;
+  margin: 0 !important;
+  border-bottom: 1px dashed #e2e8f0;
+}
+
+#ticket-detail .analysis-ticket-info .ticket-description-item:last-child {
+  border-bottom: none;
+}
+
+/* Kolom kanan: hilangkan kotak abu-abu luar pada riwayat chat */
+#ticket-detail #ticket-chat-history {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 4px 0 12px 0 !important;
+  box-shadow: none !important;
+}
+
+#ticket-detail .ticket-chat-row:not(.it) .ticket-chat-bubble {
+  background: #1d4ed8 !important;
+  border-color: #1e40af !important;
+  color: #ffffff !important;
+}
+
+#ticket-detail .ticket-chat-row:not(.it) .ticket-chat-bubble a,
+#ticket-detail .ticket-chat-row:not(.it) .ticket-chat-bubble small,
+#ticket-detail .ticket-chat-row:not(.it) .ticket-chat-bubble span {
+  color: #ffffff !important;
+}
+
+/* Kotak input balasan di bawah kanan dibuat menyatu dan tidak tebal */
+#ticket-detail #reply-form.reply-row {
+  gap: 6px !important;
+  margin: 8px 0 0 0 !important;
+}
+
+#ticket-detail #reply-form .reply-input-wrap {
+  background: #f8fbff !important;
+  border: 1px solid #dce6f5 !important;
+  border-radius: 10px !important;
+  padding: 8px 10px !important;
+  box-shadow: none !important;
+}
+
+#ticket-detail #reply-form .reply-input-wrap textarea {
+  min-height: 54px !important;
+  padding: 2px 4px !important;
+  font-size: 13px !important;
+}
+
+#ticket-detail #reply-form .reply-input-actions {
+  margin-top: 4px !important;
+  gap: 8px !important;
+}
+/* =========================================================
+   DESIGN TOMBOL TUTUP TIKET (CLOSED) - TIDAK MERAH
+   ========================================================= */
+
+#ticket-detail #close-ticket-btn,
+#ticket-detail #close-ticket-btn.btn-primary {
+  background: #eaf3ff !important;
+  color: #092b59 !important;
+  border: 1px solid #c6ddff !important;
+  border-radius: 10px !important;
+  padding: 10px 18px !important;
+  font-family: inherit !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 12px rgba(15, 55, 105, 0.06) !important;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease !important;
+}
+
+#ticket-detail #close-ticket-btn:hover,
+#ticket-detail #close-ticket-btn.btn-primary:hover {
+  background: #0875b9 !important;
+  color: #ffffff !important;
+  border-color: #0875b9 !important;
+}
+
+#ticket-detail #close-ticket-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed !important;
+}
+/* =========================================================
+   CLOSED TICKET DETAIL - CENTERED & HOME THEME
+   ========================================================= */
+
+#ticket-detail .closed-detail-wrapper {
+  max-width: 840px !important;
+  width: 100% !important;
+  margin: 12px auto 16px auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 18px !important;
+}
+
+#ticket-detail .closed-header-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(120deg, #082752 0%, #0d4a99 55%, #1677e8 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid #d6e4f5 !important;
+  border-radius: 20px !important;
+  padding: 24px 26px !important;
+  box-shadow: 0 12px 30px rgba(8, 55, 112, 0.14) !important;
+  box-sizing: border-box !important;
+}
+
+#ticket-detail .closed-header-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#ticket-detail .closed-ticket-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  color: #cfe4ff;
+  margin-bottom: 4px;
+}
+
+#ticket-detail .closed-header-card h2 {
+  margin: 0 !important;
+  font-size: 24px !important;
+  font-weight: 800 !important;
+  color: #ffffff !important;
+}
+
+#ticket-detail .closed-status-badge {
+  background: #eaf3ff !important;
+  color: #092b59 !important;
+  border: 1px solid #cfe2ff !important;
+  border-radius: 999px !important;
+  padding: 6px 14px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+
+#ticket-detail .closed-title {
+  margin: 14px 0 10px !important;
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff !important;
+  overflow-wrap: anywhere;
+}
+
+#ticket-detail .closed-reporter-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 13px;
+  color: #e2efff !important;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+#ticket-detail .closed-reporter-info i {
+  color: #8cc5ff;
+  width: 16px;
+}
+
+#ticket-detail .closed-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+#ticket-detail .closed-meta-item {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 11px 14px;
+}
+
+#ticket-detail .closed-meta-item small {
+  display: block;
+  font-size: 11px;
+  color: #cfe4ff;
+  margin-bottom: 3px;
+}
+
+#ticket-detail .closed-meta-item strong {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+#ticket-detail .closed-section-card {
+  background: #ffffff !important;
+  border: 1px solid #e6edf7 !important;
+  border-radius: 18px !important;
+  padding: 22px 24px !important;
+  box-shadow: 0 12px 35px rgba(15, 55, 105, 0.08) !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+#ticket-detail .closed-section-card h3 {
+  margin: 0 0 14px 0 !important;
+  font-size: 16px !important;
+  font-weight: 750 !important;
+  color: #092b59 !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#ticket-detail .closed-section-card h3 i {
+  color: #1265d8;
+}
+
+#ticket-detail .closed-section-card .description.closed-description-box {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  background: #f8fbff !important;
+  border: 1px solid #e0ebfa !important;
+  border-radius: 14px !important;
+  padding: 16px 18px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  box-sizing: border-box !important;
+}
+
+#ticket-detail .closed-description-box .ticket-description-item {
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #dbe6f5;
+  margin-bottom: 0 !important;
+}
+
+#ticket-detail .closed-description-box .ticket-description-item:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+#ticket-detail .closed-description-box strong {
+  display: block;
+  font-size: 13px;
+  color: #1265d8 !important;
+  margin-bottom: 4px;
+}
+
+#ticket-detail .closed-description-box p {
+  margin: 0 !important;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #183153 !important;
+  overflow-wrap: anywhere;
+}
+
+#ticket-detail .closed-section-card a {
+  color: #1265d8 !important;
+}
+
+#ticket-detail .closed-completed-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px 22px;
+  background: #eaf3ff !important;
+  border: 1px solid #c6ddff !important;
+  border-left: 5px solid #1265d8 !important;
+  border-radius: 16px !important;
+  color: #092b59 !important;
+  box-shadow: 0 8px 22px rgba(15, 55, 105, 0.05);
+  box-sizing: border-box !important;
+  width: 100% !important;
+}
+
+#ticket-detail .closed-completed-icon {
+  font-size: 22px;
+  color: #1265d8;
+  line-height: 1.2;
+}
+
+#ticket-detail .closed-completed-banner h3 {
+  margin: 0 0 4px 0 !important;
+  font-size: 15px !important;
+  font-weight: 750 !important;
+  color: #092b59 !important;
+}
+
+#ticket-detail .closed-completed-banner p {
+  margin: 0 !important;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #475569 !important;
+}
+
+@media (max-width: 600px) {
+  #ticket-detail .closed-header-card,
+  #ticket-detail .closed-section-card {
+    padding: 18px 16px !important;
+    border-radius: 16px !important;
+  }
+
+  #ticket-detail .closed-meta-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Membuat Issue Title turun ke bawah jika terlalu panjang */
+table td:nth-child(4) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  max-width: 250px;
+  vertical-align: top;
+}
+.wa-context-menu[hidden] {
+  display: none !important;
+}
+.wa-context-menu {
+  position: fixed;
+  z-index: 99999;
+  width: 185px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(11, 20, 26, 0.16), 0 2px 6px rgba(11, 20, 26, 0.08);
+  padding: 8px 0;
+  font-family: inherit;
+}
+
+.wa-context-item {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14.5px;
+  font-weight: 400;
+  color: #3b4a54;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.12s ease;
+}
+
+.wa-context-item i {
+  width: 18px;
+  text-align: center;
+  font-size: 15px;
+  color: #54656f;
+}
+
+.wa-context-item:hover {
+  background-color: #f0f2f5;
+}
+
+.wa-context-divider {
+  border: none;
+  border-top: 1px solid #e9edef;
+  margin: 6px 0;
+}
+
+.wa-context-delete {
+  color: #3b4a54;
+}
+
+.wa-context-delete i {
+  color: #54656f;
+}
+
+.wa-context-delete:hover {
+  background-color: #fef2f2;
+  color: #dc2626;
+}
+
+.wa-context-delete:hover i {
+  color: #dc2626;
+}
+
+/* Kotak preview saat membalas pesan */
+.wa-reply-preview {
+  background: #f8fafc;
+  border-left: 4px solid #2563eb;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+}
+
+.wa-reply-preview-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.wa-reply-preview-body strong {
+  display: block;
+  color: #2563eb;
+  margin-bottom: 2px;
+}
+
+.wa-reply-preview-body p {
+  margin: 0;
+  color: #475569;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wa-reply-cancel {
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 0 4px;
+  line-height: 1;
+}
+
+.wa-reply-cancel:hover {
+  color: #0f172a;
+}
+/* =========================================================
+   TOMBOL SUBMIT TICKET (NORMAL, HOVER & KLIK/ACTIVE)
+   ========================================================= */
+#page-keluhan button[type="submit"],
+#page-keluhan .submit-btn {
+  background: #1265d8 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 9px !important;
+  padding: 13px 20px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  box-shadow: 0 6px 16px rgba(18, 101, 216, 0.22) !important;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease !important;
+}
+
+#page-keluhan button[type="submit"]:hover,
+#page-keluhan .submit-btn:hover {
+  background: #092b59 !important;
+  color: #ffffff !important;
+  box-shadow: 0 8px 20px rgba(9, 43, 89, 0.28) !important;
+  transform: translateY(-1px) !important;
+}
+
+#page-keluhan button[type="submit"]:active,
+#page-keluhan .submit-btn:active {
+  background: #eaf3ff !important;
+  color: #1265d8 !important;
+  transform: translateY(0) !important;
+  box-shadow: 0 0 0 2px rgba(18, 101, 216, 0.25) !important;
+}
+.ticket-pagination {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 12px;
+}
+
+.ticket-pagination-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ticket-pagination .page-btn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 11px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #092b59;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ticket-pagination .page-btn:hover:not(:disabled) {
+  background: #eaf3ff;
+  border-color: #1265d8;
+  color: #1265d8;
+}
+
+.ticket-pagination .page-btn:active:not(:disabled) {
+  background: #dbeafe;
+  border-color: #092b59;
+  color: #092b59;
+}
+
+.ticket-pagination .page-btn.is-active {
+  background: linear-gradient(135deg, #1265d8 0%, #092b59 100%);
+  border-color: #1265d8;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(18, 101, 216, 0.22);
+}
+
+.ticket-pagination .page-nav-btn {
+  padding: 0 14px;
+}
+
+.ticket-pagination .page-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  background: #f1f5f9;
+  color: #64748b;
+}
+.ticket-pagination-info {
+  color: #64748b;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* Tombol garis 3 & menu dropdown Submit a Ticket / Track Ticket */
+.extra-hamburger-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  margin-left: 6px;
+}
+
+.extra-hamburger-btn {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #d8e5f5;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #092b59;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 4px 12px rgba(15, 55, 105, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.extra-hamburger-btn:hover {
+  background: #eaf3ff;
+  color: #1265d8;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(18, 101, 216, 0.16);
+}
+
+.extra-hamburger-dropdown {
+  position: absolute;
+  top: 46px;
+  right: 0;
+  min-width: 195px;
+  background: #ffffff;
+  border: 1px solid #e6edf7;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(15, 55, 105, 0.12);
+  padding: 6px;
+  z-index: 9999;
+}
+
+.extra-hamburger-dropdown a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  color: #183153;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.extra-hamburger-dropdown a:hover {
+  background: #eaf3ff;
+  color: #1265d8;
+}
+
+/* =========================================================
+   CUSTOMER PORTAL - TEMA DTS HELPDESK
+   ========================================================= */
+#page-customer.active {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+#page-customer .welcome-login {
+  position: relative;
+  overflow: hidden;
+  max-width: 760px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 28px;
+  border-radius: 20px;
+  text-align: center;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(66, 166, 255, 0.45), transparent 35%),
+    linear-gradient(120deg, #082752 0%, #0d4a99 55%, #1677e8 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 14px 32px rgba(8, 55, 112, 0.16);
+  box-sizing: border-box;
+}
+
+#page-customer .welcome-login h1 {
+  margin: 0 0 10px;
+  font-size: clamp(26px, 3.2vw, 34px);
+  font-weight: 800;
+  color: #ffffff;
+}
+
+#page-customer .welcome-login p {
+  margin: 0 auto;
+  max-width: 560px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #e2efff;
+}
+
+#page-customer .customer-panel {
+  max-width: 760px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#page-customer .customer-auth-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#page-customer .customer-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e6edf7;
+  border-radius: 20px;
+  padding: 32px 30px;
+  box-shadow: 0 12px 35px rgba(15, 55, 105, 0.08);
+  box-sizing: border-box;
+}
+
+#page-customer .customer-card h2 {
+  margin: 0 0 22px;
+  font-size: 22px;
+  font-weight: 800;
+  color: #092b59;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #eaf3ff;
+}
+
+#page-customer .customer-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #183153;
+}
+
+#page-customer .customer-card input:not([type="file"]) {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d8e5f5;
+  border-radius: 10px;
+  background: #f8fbff;
+  color: #183153;
+  font: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+#page-customer .customer-card input:not([type="file"]):focus {
+  border-color: #1265d8;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(18, 101, 216, 0.12);
+}
+
+#page-customer .customer-card .btn,
+#page-customer .customer-card .btn.primary {
+  width: 100%;
+  margin-top: 8px;
+  padding: 13px 20px;
+  border-radius: 10px;
+  background: #1265d8 !important;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(18, 101, 216, 0.22);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#page-customer .customer-card .btn:hover,
+#page-customer .customer-card .btn.primary:hover {
+  background: #092b59 !important;
+  color: #ffffff !important;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  #page-customer .welcome-login {
+    padding: 24px 18px;
+    border-radius: 16px;
+  }
+
+  #page-customer .customer-card {
+    padding: 24px 18px;
+    border-radius: 16px;
+  }
+}
+
+/* Sembunyikan banner guest ketika dashboard customer sudah aktif */
+#page-customer:has(#customer-account-panel:not([hidden])) .welcome-login,
+#page-customer:has(#customer-account-panel:not([hidden])) #customer-auth-panel {
+  display: none !important;
+}
+
+/* Layout Portal Customer setelah masuk (Sidebar Kiri + Konten Utama Kanan) */
+#page-customer .customer-portal-shell:not([hidden]) {
+  display: grid !important;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  align-items: start;
+}
+
+#page-customer .customer-portal-shell.is-collapsed:not([hidden]) {
+  grid-template-columns: 74px minmax(0, 1fr);
+}
+
+#page-customer .customer-sidebar {
+  position: sticky;
+  top: 92px;
+  background: #ffffff;
+  border: 1px solid #e6edf7;
+  border-radius: 20px;
+  padding: 16px 12px;
+  box-shadow: 0 12px 35px rgba(15, 55, 105, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-sizing: border-box;
+}
+
+#page-customer .customer-sidebar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 6px 12px;
+  border-bottom: 1px solid #eaf1f9;
+}
+
+#page-customer .customer-sidebar-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  color: #64748b;
+}
+
+#page-customer .customer-portal-shell.is-collapsed .customer-sidebar-label,
+#page-customer .customer-portal-shell.is-collapsed .customer-nav-item span,
+#page-customer .customer-portal-shell.is-collapsed .customer-logout-btn span {
+  display: none;
+}
+
+#page-customer .customer-sidebar-toggle {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #d8e5f5;
+  border-radius: 9px;
+  background: #f8fbff;
+  color: #092b59;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+#page-customer .customer-sidebar-toggle:hover {
+  background: #eaf3ff;
+  color: #1265d8;
+}
+
+#page-customer .customer-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#page-customer .customer-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 12px;
+  border-radius: 11px;
+  text-decoration: none;
+  color: #183153;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#page-customer .customer-nav-item i {
+  width: 18px;
+  text-align: center;
+  color: #1265d8;
+}
+
+#page-customer .customer-nav-item:hover,
+#page-customer .customer-nav-item.active {
+  background: #eaf3ff;
+  color: #1265d8;
+}
+
+#page-customer .customer-sidebar-footer {
+  padding-top: 10px;
+  border-top: 1px solid #eaf1f9;
+}
+
+#page-customer .customer-logout-btn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #f1f5f9 !important;
+  color: #092b59 !important;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-weight: 700;
+}
+
+#page-customer .customer-logout-btn:hover {
+  background: #fee2e2 !important;
+  color: #b91c1c !important;
+}
+
+#page-customer .customer-main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+#page-customer .customer-topbar-summary {
+  background: linear-gradient(120deg, #082752 0%, #0d4a99 55%, #1677e8 100%);
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 24px 28px;
+  box-shadow: 0 14px 32px rgba(8, 55, 112, 0.14);
+}
+
+#page-customer .customer-topbar-summary .dts-label {
+  color: #bfe0ff;
+  margin-bottom: 6px;
+}
+
+#page-customer .customer-topbar-summary h2 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+#page-customer .customer-topbar-summary p {
+  margin: 0;
+  font-size: 14px;
+  color: #e2efff;
+}
+
+#page-customer .customer-avatar-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: #eaf3ff;
+  border: 2px solid #c6ddff;
+  color: #1265d8;
+  font-size: 12px;
+  font-weight: 700;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+#page-customer .customer-avatar-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 850px) {
+  #page-customer .customer-portal-shell:not([hidden]),
+  #page-customer .customer-portal-shell.is-collapsed:not([hidden]) {
+    grid-template-columns: 1fr !important;
+  }
+
+  #page-customer .customer-sidebar {
+    position: static;
+  }
+}
+/* =========================================
+   CUSTOMER PROFILE DROPDOWN
+   ========================================= */
+.customer-profile-menu {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.customer-profile-toggle {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #d8e5f5;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #092b59;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 15px;
+  box-shadow: 0 4px 12px rgba(15, 55, 105, 0.06);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.customer-profile-toggle:hover {
+  background: #eaf3ff;
+  color: #1265d8;
+  border-color: #b7d3fa;
+}
+
+.customer-profile-dropdown {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  min-width: 220px;
+  background: #ffffff;
+  border: 1px solid #e6edf7;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(15, 55, 105, 0.14);
+  padding: 10px;
+  z-index: 9999;
+}
+
+.customer-profile-dropdown[hidden] {
+  display: none !important;
+}
+
+.customer-dropdown-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+}
+
+.customer-menu-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #eaf3ff;
+  color: #1265d8;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.customer-dropdown-heading strong {
+  display: block;
+  font-size: 13.5px;
+  color: #092b59;
+}
+
+.customer-dropdown-heading small {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.customer-dropdown-divider {
+  height: 1px;
+  background: #e6edf7;
+  margin: 8px 0;
+}
+
+#customer-guest-menu a,
+#customer-logged-menu a,
+#customer-logged-menu button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border: none;
+  background: transparent;
+  color: #183153;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#customer-guest-menu a:hover,
+#customer-logged-menu a:hover,
+#customer-logged-menu button:hover {
+  background: #eaf3ff;
+  color: #1265d8;
+}
+/* Merapatkan jarak nav, ikon profil, dan tombol garis 3 di topbar */
+.topbar {
+  gap: 12px !important;
+}
+
+.topbar nav {
+  margin-left: auto !important;
+  gap: 6px !important;
+  height: auto !important;
+}
+
+.customer-profile-menu {
+  margin-left: 4px !important;
+}
+
+.extra-hamburger-wrap {
+  margin-left: 2px !important;
+}

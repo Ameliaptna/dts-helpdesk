@@ -1,0 +1,20 @@
+{
+  "name": "dts-helpdesk-project",
+  "version": "1.0.0",
+  "description": "DTS Helpdesk ticketing system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^2.0.2",
+    "nodemailer": "^6.10.1",
+    "openai": "^7.51.0"
+  }
+}

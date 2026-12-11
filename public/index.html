@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DTS Helpdesk</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    /* Styling simpel & rapi untuk tombol mata tanpa animasi */
+    .password-wrapper {
+      position: relative;
+      width: 100%;
+      display: flex;
+      align-items: center;
+    }
+    .password-wrapper input {
+      width: 100%;
+      padding-right: 40px !important;
+      box-sizing: border-box;
+    }
+    .btn-eye-svg {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6b7280;
+      outline: none;
+    }
+    .btn-eye-svg:hover {
+      color: #374151;
+    }
+    .btn-eye-svg svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 2;
+    }
+
+    .submit-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #2563eb;
+      color: #ffffff;
+      border: 1px solid #2563eb;
+      border-radius: 8px;
+      padding: 11px 22px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.12s ease, box-shadow 0.2s ease;
+    }
+    .submit-btn:hover {
+      background-color: #1d4ed8;
+      border-color: #1d4ed8;
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.28);
+      transform: translateY(-1px);
+    }
+    .submit-btn:active {
+      background-color: #1e40af;
+      border-color: #1e40af;
+      transform: translateY(0);
+      box-shadow: none;
+    }
+    .submit-btn:focus-visible {
+      outline: 3px solid rgba(37, 99, 235, 0.35);
+      outline-offset: 2px;
+    }
+  </style>
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#beranda" aria-label="DTS Helpdesk">
+    <img
+      src="https://ptdts.co.id/assets/img/LOGO_small.png"
+      alt="Logo PT Data Teknologi Semesta"
+      class="brand-logo"
+    >
+    <span><b>DTS</b> Helpdesk</span>
+  </a>
+
+  <nav class="main-nav">
+    <a data-page="beranda" href="#beranda" class="active">Home</a>
+    <a data-page="keluhan" href="#keluhan">Submit a Ticket</a>
+    <a data-page="tracking" href="#tracking">Track Ticket</a>
+    <a data-page="login" class="it-nav" href="#login">IT Dashboard</a>
+  </nav>
+</header>
+
+
+<main class="shell">
+  <section id="page-beranda" class="page active">
+    <div class="hero">
+      
+<h1>Your IT Support,<br>Our Priority.</h1>
+
+<p>
+  Dedicated support to keep your business running smoothly.
+  Our IT team is ready to assist you with reliable solutions.
+</p>
+
+<img
+  src="https://ptdts.co.id/assets/img/Cyber-Security-PNG-DTS.png"
+  alt="Ilustrasi Cyber Security DTS"
+  class="hero-dts-image"
+>
+
+      <div class="hero-actions">
+        <a href="#keluhan" class="dts-btn">Laporkan Keluhan</a>
+      </div>
+    </div>
+
+    
+<!-- FAQ -->
+<section class="dts-faq">
+  <div class="dts-section-heading">
+    <span class="dts-label">HELP CENTER</span>
+    <h2>Frequently Asked Questions</h2>
+    <p>Find answers to common questions about DTS Helpdesk services.</p>
+  </div>
+
+  <details>
+    <summary>How do I submit an IT support request?</summary>
+    <p>
+      Select Submit a Request, complete the security verification,
+      and fill out the reporting form with details of your issue.
+    </p>
+  </details>
+
+  <details>
+    <summary>How can I track my ticket status?</summary>
+    <p>
+      Go to Ticket Tracking and enter your ticket number
+      and registered email address.
+    </p>
+  </details>
+
+  <details>
+    <summary>Can I communicate directly with the IT team?</summary>
+    <p>
+      Yes. After verifying your ticket and email, you can use
+      the chat feature on the Ticket Tracking page.
+    </p>
+  </details>
+
+  <details>
+    <summary>Can I upload supporting attachments?</summary>
+    <p>
+      Yes. You can attach supporting files when submitting
+      a request, subject to the allowed file formats and size limits.
+    </p>
+  </details>
+
+  <details>
+    <summary>Do I need to register an account first?</summary>
+    <p>
+      Yes. Please register your account first through the profile icon in the top bar
+      before accessing your customer account features.
+    </p>
+  </details>
+</section>
+
+<!-- CONTACT DTS -->
+<section class="dts-contact">
+
+  <div class="dts-contact-heading">
+    <span class="dts-label">PT DATA TEKNOLOGI SEMESTA</span>
+    <h2>Get in Touch with Our IT Support Team</h2>
+    <p>
+      Need further assistance? Our team is ready to help
+      during business hours.
+    </p>
+  </div>
+
+  <div class="dts-contact-details">
+
+    <div class="dts-contact-item">
+      <i class="fa-solid fa-location-dot"></i>
+      <div>
+        <b>Office Address</b>
+        <p>
+          Bellezza BSA 1st Floor Unit 106,<br>
+          Jl. Letjen Soepeno - Kebayoran Lama,<br>
+          Jakarta Selatan 12210, Indonesia
+        </p>
+      </div>
+    </div>
+
+    <div class="dts-contact-item">
+      <i class="fa-solid fa-globe"></i>
+      <div>
+        <b>Website</b>
+        <p>
+          <a href="https://ptdts.co.id" target="_blank" rel="noopener noreferrer">
+          ptdts.co.id
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <div class="dts-contact-item">
+      <i class="fa-solid fa-envelope"></i>
+      <div>
+        <b>Email</b>
+        <p>
+          <a href="mailto:support@ptdts.co.id">
+            support@ptdts.co.id
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <div class="dts-contact-item">
+      <i class="fa-solid fa-clock"></i>
+      <div>
+        <b>Business Hours</b>
+        <p>
+          Monday - Friday<br>
+          09:00 AM - 05:00 PM WIB
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="dts-contact-footer">
+    <b>DTS Helpdesk</b>
+    <p>IT Customer Support & Ticket Management</p>
+  </div>
+
+</section> <!-- Penutup dts-contact -->
+</section> <!-- PENUTUP PAGE BERANDA -->
+
+  
+<section id="page-verifikasi" class="page">
+  <div style="text-align: center; margin: 40px auto;">
+
+    <div
+      class="g-recaptcha"
+      data-sitekey="6Lf91jkuAAAAAPQi4-f0wZEj-6_Y8oylj_tE99Ub"
+      data-callback="onCaptchaChecked"
+      data-expired-callback="onCaptchaExpired"
+      style="display: inline-block;"
+    ></div>
+
+    <p id="captcha-message" class="message"></p>
+
+    <button id="verify-captcha-btn" type="button" hidden>
+      Next
+    </button>
+
+  </div>
+</section>
+
+
+  
+<section id="page-keluhan" class="page">
+  <form id="ticket-form" class="form-layout">
+    <!-- Left Column: Customer Information -->
+    <div class="form-col">
+      <h2>Customer Information</h2>
+
+      <label>Customer Name
+        <input name="customer_name" required placeholder="Full name">
+      </label>
+
+      <label>Active Email
+        <input type="email" name="email" required placeholder="name@company.com">
+      </label>
+
+      <label>Company Name
+        <input name="company_name" required placeholder="Company name">
+      </label>
+
+      <label>Issue Category
+  <select name="category" required>
+    <option value="" selected disabled>Select a category</option>
+    <option>Hardware</option>
+    <option>Software</option>
+  </select>
+</label>
+
+      <select name="urgency" required>
+  <option value="" selected disabled>Select a priority</option>
+  <option>Low</option>
+  <option>Medium</option>
+  <option>High</option>
+  <option>Critical</option>
+</select>
+      </label>
+    </div>
+
+    <!-- Right Column: Issue Description & File Upload -->
+    <div class="form-col">
+      <h2>Issue Description</h2>
+
+      <label>Issue Title
+        <input name="title" required maxlength="150" placeholder="Brief issue summary">
+      </label>
+
+      <label>Issue Description
+        <textarea name="description" rows="4" required maxlength="255"
+          placeholder="Describe the issue you are experiencing in detail..."></textarea>
+      </label>
+
+      <label>Assistance Required
+        <textarea name="help_needed" rows="4" maxlength="255"
+          placeholder="Describe the assistance you need"></textarea>
+      </label>
+
+      <label class="attachment-label">
+        Attachments <span class="muted">(optional)</span>
+        <input
+          type="file"
+          id="attachment-input"
+          name="attachment"
+          multiple
+          accept=".png,.jpg,.jpeg,.pdf,.doc,.docx,.xls,.xlsx,.txt,.zip"
+        >
+      </label>
+
+      <div id="attachment-list"></div>
+
+      <p class="hint">
+        Maximum 10 files with a combined total size of 5 MB.
+        Supported formats: images, PDF, documents, spreadsheets, TXT, or ZIP.
+      </p>
+
+      <button class="btn primary submit-btn" type="submit">Submit Ticket</button>
+      <p id="form-message" class="message" role="status"></p>
+    </div>
+  </form>
+</section>
+
+
+  <section id="page-success" class="page">
+    <div class="success-card">
+  <div class="checkmark">✓</div>
+  <h1>Ticket Successfully Submitted!</h1>
+  <p>Your report has been successfully recorded in the Helpdesk system.</p>
+</div>
+    <div class="ticket-number">
+      <span>Your Ticket Number</span>
+      <div style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+        <strong id="success-number">—</strong>
+        <button
+          type="button"
+          onclick="copyTicketNumber()"
+          title="Salin nomor tiket"
+          style="background: none; border: none; cursor: pointer; padding: 4px; color: #333;"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg"
+               width="19" height="19" viewBox="0 0 24 24"
+               fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round">
+            <rect x="8" y="8" width="13" height="13" rx="2"/>
+            <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>
+          </svg>
+        </button>
+      </div>
+      <p>Save this ticket number to track the progress of your request.</p>
+    </div>
+    <div id="success-info" class="white-panel"></div>
+    
+<div class="white-panel dts-ticket-process">
+
+  <div class="ticket-process-heading">
+    <span class="dts-label">TICKET PROGRESS</span>
+    <h2>Ticket Handling Process</h2>
+    <p>
+      Follow each stage of your ticket until the reported issue
+      has been successfully resolved.
+    </p>
+  </div>
+
+  <div class="ticket-process-timeline">
+
+    <div class="ticket-process-step">
+      <div class="ticket-step-icon">
+        <i class="fa-solid fa-circle-check"></i>
+      </div>
+      <div class="ticket-step-content">
+        <span class="ticket-step-number">STEP 01</span>
+        <h3>Ticket Submitted</h3>
+        <p>Your report has been successfully received and recorded in our system.</p>
+      </div>
+    </div>
+
+    <div class="ticket-process-step">
+      <div class="ticket-step-icon">
+        <i class="fa-solid fa-user-clock"></i>
+      </div>
+      <div class="ticket-step-content">
+        <span class="ticket-step-number">STEP 02</span>
+        <h3>Waiting for Admin</h3>
+        <p>Our IT team will review your report and assess the reported issue.</p>
+      </div>
+    </div>
+
+    <div class="ticket-process-step">
+      <div class="ticket-step-icon">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+      </div>
+      <div class="ticket-step-content">
+        <span class="ticket-step-number">STEP 03</span>
+        <h3>Issue Resolution</h3>
+        <p>Our technician will work on resolving the reported issue.</p>
+      </div>
+    </div>
+
+    <div class="ticket-process-step">
+      <div class="ticket-step-icon">
+        <i class="fa-solid fa-flag-checkered"></i>
+      </div>
+      <div class="ticket-step-content">
+        <span class="ticket-step-number">STEP 04</span>
+        <h3>Ticket Completed</h3>
+        <p>The technician has completed the handling process and resolved the issue.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="ticket-process-footer">
+    <div>
+      <h3>Need to check your ticket?</h3>
+      <p>Track your ticket status and stay updated on its progress.</p>
+    </div>
+
+    <a class="btn primary" href="#tracking">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      Track Your Ticket
+    </a>
+  </div>
+
+</div>
+
+  </section>
+
+  
+<section id="page-tracking" class="page">
+
+  <div id="tracking-login-card" class="tracking-login-card">
+    <div id="tracking-verify-view">
+      <div class="tracking-login-icon">🔐</div>
+
+      <h1>Ticket Tracking Verification</h1>
+
+      <p class="tracking-login-desc">
+        Please enter your ticket number and registered email address
+        to view the progress of your request.
+      </p>
+
+      <form id="tracking-form" class="tracking-login-form">
+
+        <label>
+          Ticket Number
+          <input
+            type="text"
+            name="ticket_no"
+            placeholder="Enter your ticket number"
+            required
+          >
+        </label>
+
+        <label>
+          Registered Email
+          <input
+            type="email"
+            name="email"
+            placeholder="name@company.com"
+            required
+          >
+        </label>
+
+        <button type="submit" class="btn primary">
+          Verify and Track Ticket
+        </button>
+
+        <p id="tracking-message" class="message"></p>
+
+      </form>
+
+      <div style="text-align: center; margin-top: 12px;">
+        <button
+          type="button"
+          id="forgot-ticket-toggle"
+          style="background: none; border: none; color: #2563eb; cursor: pointer; font-size: 13px; text-decoration: underline;"
+        >
+          Forgot Ticket Number?
+        </button>
+      </div>
+
+      <div class="tracking-security">
+        🔒 Ticket information can only be accessed by the registered
+        email owner.
+      </div>
+    </div>
+
+    <div id="forgot-ticket-panel" hidden>
+      <div class="tracking-login-icon">🎫</div>
+
+      <h1>Forgot Ticket Number</h1>
+
+      <p class="tracking-login-desc">
+        Enter your registered email address to find your ticket number,
+        then copy it to track your ticket.
+      </p>
+
+      <div class="tracking-login-form">
+        <label>
+          Registered Email
+          <input
+            type="email"
+            id="forgot-ticket-email"
+            placeholder="name@company.com"
+          >
+        </label>
+
+        <button type="button" id="forgot-ticket-submit" class="btn primary">
+          Find Ticket
+        </button>
+
+        <p id="forgot-ticket-message" class="message"></p>
+        <div id="forgot-ticket-results"></div>
+
+        <button
+          type="button"
+          id="forgot-ticket-back"
+          class="btn"
+          style="margin-top: 4px;"
+        >
+          Back to Ticket Verification
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="tracking-result"></div>
+
+  <div id="customer-ticket-chat" class="customer-ticket-chat" hidden>
+
+    <div id="ticket-chat-verification" class="ticket-chat-verification">
+      <div class="verification-icon">💬</div>
+
+      <h2>Start Chat with IT Support</h2>
+
+      <p>
+        Please verify your ticket first to continue the conversation
+        with the IT Support team.
+      </p>
+
+      <form id="ticket-chat-verify-form">
+
+        <label>Ticket Number
+          <input
+            type="text"
+            id="ticket-chat-ticket-no"
+            name="ticket_no"
+            placeholder="Example: HD-2026-0143"
+            required
+          >
+        </label>
+
+        <label>Registered Email
+          <input
+            type="email"
+            id="ticket-chat-email"
+            name="email"
+            placeholder="name@company.com"
+            required
+          >
+        </label>
+
+        <button type="submit" class="btn primary">
+          Verify and Start Chat
+        </button>
+
+        <p id="ticket-chat-verify-message" class="message"></p>
+
+      </form>
+    </div>
+
+    <div id="ticket-chat-conversation" hidden>
+      <div class="ticket-chat-header">
+        <div>
+          <h2>Customer Chat</h2>
+          <p id="ticket-chat-ticket-info"></p>
+        </div>
+        <span>IT Support</span>
+      </div>
+
+      <div id="ticket-chat-messages">
+        <p>No messages yet. Start the conversation.</p>
+      </div>
+
+      <form id="ticket-chat-form"
+        enctype="multipart/form-data"
+        class="ticket-chat-compose">
+
+        <input
+          type="text"
+          id="ticket-chat-input"
+          name="message"
+          placeholder="Type a message..."
+          autocomplete="off"
+          maxlength="2000"
+        >
+
+        <label
+          for="ticket-chat-attachment"
+          class="ticket-chat-clip"
+          title="Attach file"
+          aria-label="Attach file"
+        >
+          📎
+        </label>
+
+        <input
+          type="file"
+          id="ticket-chat-attachment"
+          name="attachment"
+          multiple
+          accept=".png,.jpg,.jpeg,.pdf,.doc,.docx,.xls,.xlsx,.txt,.zip"
+          hidden
+        >
+
+        <button type="submit" class="ticket-chat-send">
+          Send
+        </button>
+      </form>
+
+      <div id="ticket-chat-attachment-list"></div>
+
+      <p id="ticket-chat-message" class="message"></p>
+    </div>
+
+  </div>
+
+</section>
+
+  <section id="page-login" class="page">
+    <div class="welcome-login">
+      <h1>Welcome!</h1>
+      <p>Please sign in using your company email account<br>to access the IT dashboard.</p>
+    </div>
+    <form id="login-form" class="login-card">
+      <h2>IT Support Login</h2>
+      <p>Exclusive access for IT Admins and Technicians</p>
+      
+      <label>Company Email
+        <input type="email" name="email" placeholder="Name@company.com" required>
+      </label>
+      <small>Use the official email registered by the company.</small>
+      
+      <label>Password
+        <div class="password-wrapper">
+          <input type="password" id="input-password" name="password" placeholder="Enter password" required>
+          <button type="button" class="btn-eye-svg" id="toggle-pw-btn" onclick="togglePasswordView()" aria-label="Show password">
+            <svg id="icon-eye-open" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+            </svg>
+            <svg id="icon-eye-closed" style="display: none;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858-5.908a8.962 8.962 0 013.982-.963c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m-0.469 0.469A9.993 9.993 0 0112 19c-1.275 0-2.5-.238-3.626-.673M3 3l18 18" />
+            </svg>
+          </button>
+        </div>
+      </label>
+      
+      <button class="btn primary" type="submit">Sign In to IT Dashboard</button>
+      <small class="center">Protected internal access</small>
+      <p id="login-message" class="message"></p>
+    </form>
+  </section>
+
+  <section id="page-dashboard" class="page">
+    <!-- SEARCH AND LOGOUT -->
+    <div class="dashboard-search">
+      <input id="it-search" placeholder="⌕  Search ticket/title">
+      <button id="logout" class="btn">Logout</button>
+    </div>
+
+    <!-- DASHBOARD TICKET STATS -->
+    <div class="ticket-stats">
+      <div class="ticket-stat">
+        <span>Analysis</span>
+        <strong id="stat-analysis">0</strong>
+      </div>
+
+      <div class="ticket-stat">
+        <span>Closed</span>
+        <strong id="stat-closed">0</strong>
+      </div>
+
+      <div class="ticket-stat">
+        <span>Unread Customer Chats</span>
+        <strong id="stat-chat-customer">0</strong>
+      </div>
+    </div>
+    <!-- END TICKET STATS -->
+
+    <div class="dashboard-panel">
+      <div class="tabs">
+        <button data-status="Analysis">Analysis</button>
+        <button data-status="Closed">Closed</button>
+      </div>
+
+      <div class="dashboard-columns">
+        <div id="ticket-list" class="ticket-list"></div>
+        <div id="ticket-detail" class="ticket-detail">
+          <div class="empty-state">Select a ticket to view details and handle the issue.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+<section id="page-customer" class="page">
+    <div class="welcome-login">
+      <h1>Customer Portal</h1>
+      <p>Create your account to manage your profile and track IT support tickets.</p>
+    </div>
+
+    <!-- CUSTOMER LOGIN & REGISTRATION -->
+    <div id="customer-auth-panel" class="customer-panel">
+      <div class="customer-auth-grid">
+
+        <form id="customer-login-form" class="customer-card">
+          <h2>Customer Login</h2>
+
+          <label>Email
+            <input type="email" name="email" placeholder="name@company.com" required>
+          </label>
+
+          <label>Password
+            <input type="password" name="password" placeholder="Enter your password" required>
+          </label>
+
+          <button class="btn primary" type="submit">Login</button>
+          <p id="customer-login-message" class="message"></p>
+        </form>
+
+        <form id="customer-register-form" class="customer-card">
+          <h2>Customer Registration</h2>
+
+          <label>Full Name
+            <input name="name" placeholder="Enter your full name" required>
+          </label>
+
+          <label>Company Name
+            <input name="company" placeholder="Enter company name" required>
+          </label>
+
+          <label>Email
+            <input type="email" name="email" placeholder="name@company.com" required>
+          </label>
+
+          <label>Phone Number
+            <input name="phone" placeholder="Optional phone number">
+          </label>
+
+          <label>Password
+            <input type="password" name="password" placeholder="Minimum 8 characters"
+                   minlength="8" required>
+          </label>
+
+          <button class="btn primary" type="submit">Register</button>
+          <p id="customer-register-message" class="message"></p>
+        </form>
+
+      </div>
+    </div>
+
+    <!-- DASHBOARD CUSTOMER (SIDEBAR + CONTENT LAYOUT) -->
+    <div id="customer-account-panel" class="customer-panel customer-portal-shell" hidden>
+
+      <aside id="customer-sidebar" class="customer-sidebar">
+        <div class="customer-sidebar-top">
+          <span class="customer-sidebar-label">CUSTOMER MENU</span>
+          <button
+            type="button"
+            id="customer-sidebar-toggle"
+            class="customer-sidebar-toggle"
+            aria-label="Toggle Sidebar"
+            title="Toggle Sidebar"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+
+        <nav class="customer-sidebar-nav">
+          <a href="#customer-profile-section" class="customer-nav-item active">
+            <i class="fa-solid fa-user"></i>
+            <span>My Profile</span>
+          </a>
+          <a href="#customer-tickets-section" class="customer-nav-item">
+            <i class="fa-solid fa-ticket"></i>
+            <span>Ticket History</span>
+          </a>
+          <a href="#customer-password-section" class="customer-nav-item">
+            <i class="fa-solid fa-lock"></i>
+            <span>Change Password</span>
+          </a>
+        </nav>
+
+        <div class="customer-sidebar-footer">
+          <button type="button" id="customer-logout" class="btn customer-logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Logout</span>
+          </button>
+        </div>
+      </aside>
+
+      <div class="customer-main-content">
+
+        <div class="customer-topbar-summary">
+          <div>
+            <span class="dts-label">ACTIVE CUSTOMER WORKSPACE</span>
+            <h2>Customer Account Overview</h2>
+            <p>Manage your profile details, security settings, and submitted support tickets.</p>
+          </div>
+        </div>
+
+        <div id="customer-profile-section" class="customer-card">
+          <div class="customer-account-header">
+            <h2>My Profile</h2>
+          </div>
+
+          <form id="customer-profile-form">
+
+            <div class="customer-avatar-wrap">
+              <img id="customer-avatar-preview" hidden alt="Profile photo">
+              <span id="customer-avatar-placeholder">Profile Photo</span>
+            </div>
+
+            <label>Profile Photo
+              <input type="file" id="customer-avatar-file"
+                     accept="image/png,image/jpeg,image/webp">
+            </label>
+
+            <label>Full Name
+              <input name="name" required>
+            </label>
+
+            <label>Company Name
+              <input name="company" required>
+            </label>
+
+            <label>Email
+              <input name="email" type="email" disabled>
+            </label>
+
+            <label>Phone Number
+              <input name="phone">
+            </label>
+
+            <button class="btn primary" type="submit">
+              Save Profile
+            </button>
+
+            <p id="customer-profile-message" class="message"></p>
+          </form>
+        </div>
+
+        <div id="customer-tickets-section" class="customer-card">
+          <h2>My Ticket History</h2>
+          <div id="customer-ticket-history">
+            Loading ticket history...
+          </div>
+        </div>
+
+        <div id="customer-password-section" class="customer-card">
+          <h2>Change Password</h2>
+
+          <form id="customer-password-form">
+            <label>Current Password
+              <input name="currentPassword" type="password" required>
+            </label>
+
+            <label>New Password
+              <input name="newPassword" type="password"
+                     minlength="8" required>
+            </label>
+
+            <label>Confirm New Password
+              <input name="confirmPassword" type="password"
+                     minlength="8" required>
+            </label>
+
+            <button class="btn primary" type="submit">
+              Change Password
+            </button>
+
+            <p id="customer-password-message" class="message"></p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+  function formatWIB(isoString) {
+    if (!isoString) return '-';
+    return new Date(isoString).toLocaleString('id-ID', {
+      timeZone: 'Asia/Jakarta',
+      dateStyle: 'medium',
+      timeStyle: 'medium'
+    }) + ' WIB';
+  }
+  async function copyTicketNumber() {
+    const ticketNumber = document.getElementById('success-number').textContent.trim();
+
+   try {
+  await navigator.clipboard.writeText(ticketNumber);
+  alert('Ticket number copied!');
+} catch (error) {
+  alert('Failed to copy ticket number.');
+}
+  }
+
+  function togglePasswordView() {
+    const pwInput = document.getElementById('input-password');
+    const eyeOpen = document.getElementById('icon-eye-open');
+    const eyeClosed = document.getElementById('icon-eye-closed');
+
+    if (pwInput.type === 'password') {
+      pwInput.type = 'text';
+      eyeOpen.style.display = 'none';
+      eyeClosed.style.display = 'block';
+    } else {
+      pwInput.type = 'password';
+      eyeOpen.style.display = 'block';
+      eyeClosed.style.display = 'none';
+    }
+  }
+
+  (function () {
+    const navLinks = document.querySelectorAll('.topbar nav.main-nav a[data-page]');
+    navLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        navLinks.forEach(function (item) {
+          item.classList.remove('active');
+        });
+        link.classList.add('active');
+      });
+    });
+  })();
+
+ (function () {
+    const portalShell = document.getElementById('customer-account-panel');
+    const sidebarToggle = document.getElementById('customer-sidebar-toggle');
+    if (!portalShell || !sidebarToggle) return;
+
+    sidebarToggle.addEventListener('click', function () {
+      portalShell.classList.toggle('is-collapsed');
+    });
+
+    portalShell.querySelectorAll('.customer-nav-item').forEach(function (link) {
+      link.addEventListener('click', function () {
+        portalShell.querySelectorAll('.customer-nav-item').forEach(function (item) {
+          item.classList.remove('active');
+        });
+        link.classList.add('active');
+      });
+    });
+  })();
+
+  (function () {
+    const loginForm = document.getElementById('customer-login-form');
+    const registerForm = document.getElementById('customer-register-form');
+    if (!loginForm || !registerForm) return;
+
+    function showAuthMode(mode) {
+      if (mode === 'register') {
+        loginForm.hidden = true;
+        registerForm.hidden = false;
+      } else {
+        loginForm.hidden = false;
+        registerForm.hidden = true;
+      }
+    }
+
+    document.querySelectorAll('[data-customer-action="login"]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        showAuthMode('login');
+      });
+    });
+
+    document.querySelectorAll('[data-customer-action="register"]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        showAuthMode('register');
+      });
+    });
+  })();
+</script>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script src="/app.js"></script>
+<div id="wa-message-menu" class="wa-context-menu" role="menu" hidden>
+  <button type="button" class="wa-context-item" data-action="reply">
+    <i class="fa-solid fa-reply"></i>
+    <span>Reply</span>
+  </button>
+  <button type="button" class="wa-context-item" data-action="copy">
+    <i class="fa-regular fa-copy"></i>
+    <span>Copy</span>
+  </button>
+  <hr class="wa-context-divider">
+  <button type="button" class="wa-context-item wa-context-delete" data-action="delete">
+    <i class="fa-regular fa-trash-can"></i>
+    <span>Delete</span>
+  </button>
+</div>
+</body>
+</html>
